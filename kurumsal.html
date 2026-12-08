@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kurumsal Sigortalar | Meltem Demirel Sigorta</title>
+<meta name="description" content="Dükkândan otele, filodan çalışanlarınıza kadar esnaf ve KOBİ'lere özel sigorta çözümleri.">
+<meta name="theme-color" content="#17233F">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="kurumsal">
+<header id="site-header"></header>
+<main id="icerik">
+<section class="page-head"><div class="wrap"><div class="crumbs"><a href="index.html">Ana sayfa</a> / Kurumsal</div><h1>Kurumsal sigortalar</h1><p>Dükkândan otele, filodan çalışanlarınıza kadar esnaf ve KOBİ'lere özel sigorta çözümleri.</p></div></section>
+<section class="section" style="padding-top:48px"><div class="wrap listing">
+<nav class="side" id="side" aria-label="Kategoriler"></nav>
+<div id="groups"></div>
+</div></section>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/site.js"></script>
+<script>var T='kurumsal',ks=MD.kategoriler[T].slice(1),side=document.getElementById('side'),g=document.getElementById('groups');
+side.innerHTML=ks.map(function(k){return '<a href="#'+k[0]+'">'+k[1]+'</a>'}).join('');
+g.innerHTML=ks.map(function(k){return '<section class="group" id="'+k[0]+'"><h2>'+k[1]+'</h2>'+MD.urunler[T].filter(function(u){return u.kat===k[0]}).map(function(u){return '<div class="row-p"><div><h3><a href="urun.html#'+u.id+'">'+u.ad+'</a>'+(u.rozet?'<span class="note-z">'+u.rozet+'</span>':'')+'</h3><p>'+u.ozet+'</p></div><div class="acts"><a class="btn btn-ghost btn-sm" href="urun.html#'+u.id+'">İncele</a><a class="btn btn-primary btn-sm" href="teklif-al.html#'+u.id+'">Teklif al</a></div></div>'}).join('')+'</section>'}).join('')+'<p class="muted">Aradığınız sigorta listede yoksa <a href="teklif-al.html">teklif formundan</a> yazın; onun için de teklif alalım.</p>';
+var links=side.querySelectorAll('a');
+var gs=g.querySelectorAll('.group');function act(){var cur=gs[0];gs.forEach(function(x){if(x.getBoundingClientRect().top<220)cur=x});links.forEach(function(a){a.classList.toggle('is-on',a.getAttribute('href')==='#'+cur.id)})}
+window.addEventListener('scroll',act,{passive:true});act();</script>
+</body>
+</html>

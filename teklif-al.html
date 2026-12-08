@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teklif Al | Meltem Demirel Sigorta</title>
+<meta name="description" content="25 sigorta şirketinin tekliflerini ücretsiz karşılaştırın.">
+<meta name="theme-color" content="#17233F">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="teklif">
+<header id="site-header"></header>
+<main id="icerik">
+<section class="page-head"><div class="wrap"><div class="crumbs"><a href="index.html">Ana sayfa</a> / Teklif al</div><h1>Ücretsiz teklif alın</h1><p>Üç kısa adım. 25 şirketin tekliflerini karşılaştırıp sizi arayalım.</p></div></section>
+<section class="section" style="padding-top:40px"><div class="wrap" style="max-width:820px">
+<div id="wiz">
+<ol class="stepper"><li class="is-now">Ürün</li><li>Bilgiler</li><li>İletişim</li></ol>
+<form class="form" novalidate>
+<div class="step is-now" data-step="1"><h2 style="font-size:1.35rem">Hangi sigorta için teklif istiyorsunuz?</h2><div class="pick" id="pick"></div><div class="field" id="pick-f"><div class="err">Lütfen bir ürün seçin.</div></div></div>
+<div class="step" data-step="2"><h2 style="font-size:1.35rem" id="s2h">Birkaç bilgi</h2><div class="form" id="s2"></div></div>
+<div class="step" data-step="3"><h2 style="font-size:1.35rem">Size nasıl ulaşalım?</h2><div class="form">
+<div class="row"><div class="field"><label for="t-ad">Ad soyad</label><input id="t-ad" autocomplete="name"><div class="err">Adınızı yazın.</div></div>
+<div class="field"><label for="t-tel">Telefon</label><input id="t-tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="05xx xxx xx xx"><div class="err">Geçerli bir telefon numarası yazın.</div></div></div>
+<div class="field"><label for="t-mail">E-posta (isteğe bağlı)</label><input id="t-mail" type="email" autocomplete="email"></div>
+<div class="field"><label for="t-not">Eklemek istedikleriniz</label><textarea id="t-not"></textarea></div>
+<label class="check" id="t-kvkk-l"><input type="checkbox" id="t-kvkk"> <span><a href="#">KVKK aydınlatma metnini</a> okudum, benimle iletişime geçilmesini kabul ediyorum.</span><span class="err">Devam etmek için onay kutusunu işaretleyin.</span></label></div></div>
+<div class="step-nav"><button class="btn btn-ghost" type="button" id="geri" hidden>Geri</button><span></span><button class="btn btn-primary" type="button" id="ileri">Devam</button></div>
+</form>
+<div class="success"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><h3>Teşekkürler, talebiniz alındı</h3><p class="muted">Teklifleri karşılaştırıp en kısa sürede sizi arayacağız. (Taslak: form henüz bir yere gönderilmiyor.)</p></div>
+</div></div></section>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/site.js"></script>
+<script>
+window.addEventListener("hashchange",function(){location.reload()});
+var all=MD.urunler.bireysel.concat(MD.urunler.kurumsal),pre=decodeURIComponent(location.hash.slice(1));
+var tops=['trafik','kasko','dask','konut','tamamlayici-saglik','ozel-saglik','seyahat','yabanci-saglik','imm','tekne','isyeri','otel'];
+if(pre&&tops.indexOf(pre)<0&&all.some(function(x){return x.id===pre}))tops.unshift(pre);tops=tops.slice(0,12);
+document.getElementById('pick').innerHTML=tops.map(function(id){var u=all.filter(function(x){return x.id===id})[0];return '<label><input type="radio" name="urun" value="'+u.id+'"'+(u.id===pre?' checked':'')+'>'+MD.icon(u.ikon)+u.ad+'</label>'}).join('');
+try{var st=sessionStorage.getItem('md-tel');if(st)document.getElementById('t-tel').value=st}catch(_){}
+var F={arac:[['Araç plakası','34 ABC 123'],['Ruhsat sahibinin T.C. / vergi no',''],['Ruhsat seri no','']],konut:[['Konut adresi (il / ilçe)','Kaş / Antalya'],['Brüt metrekare','120'],['Bina yapım yılı','2010']],saglik:[['Doğum tarihi',''],['Sigortalanacak kişi sayısı','1']],seyahat:[['Gidilecek ülke',''],['Seyahat tarihleri','']],hayat:[['Doğum tarihi','']],diger:[['Kısaca anlatın','']],isyeri:[['İşletme türü','Otel / pansiyon / dükkân'],['İşletme adresi',''],['Yaklaşık metrekare','']],sorumluluk:[['Faaliyet alanı','']],lojistik:[['Araç / sevkiyat sayısı','']],calisan:[['Çalışan sayısı','']]};
+var n=1,steps=document.querySelectorAll('.step'),li=document.querySelectorAll('.stepper li'),geri=document.getElementById('geri'),ileri=document.getElementById('ileri');
+function sel(){var r=document.querySelector('input[name=urun]:checked');return r&&all.filter(function(x){return x.id===r.value})[0]}
+function build2(){var u=sel();document.getElementById('s2h').textContent=u.ad+' için birkaç bilgi';document.getElementById('s2').innerHTML=(F[u.kat]||F.diger).map(function(f,i){return '<div class="field"><label for="f'+i+'">'+f[0]+'</label><input id="f'+i+'" placeholder="'+f[1]+'"></div>'}).join('')+'<p class="muted" style="margin:0;font-size:.9rem">Bilmediğiniz alanları boş bırakabilirsiniz; arayıp birlikte tamamlarız.</p>'}
+function go(to){var back=to<n;steps.forEach(function(s){var on=+s.getAttribute('data-step')===to;s.classList.toggle('is-now',on);s.classList.toggle('is-back',on&&back)});
+ li.forEach(function(l,i){l.classList.toggle('is-now',i===to-1);l.classList.toggle('is-done',i<to-1)});n=to;geri.hidden=n===1;ileri.textContent=n===3?'Teklif iste':'Devam';
+ var h=document.querySelector('.step.is-now h2');if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})}}
+ileri.addEventListener('click',function(){
+ if(n===1){var ok=!!sel();document.getElementById('pick-f').classList.toggle('has-err',!ok);if(!ok)return;build2();return go(2)}
+ if(n===2)return go(3);
+ var bad=false;['t-ad','t-tel'].forEach(function(id){var i=document.getElementById(id),f=i.closest('.field'),b=!i.value.trim()||(i.type==='tel'&&i.value.replace(/\D/g,'').length<10);f.classList.toggle('has-err',b);if(b&&!bad){i.focus();bad=true}});
+ var k=document.getElementById('t-kvkk');document.getElementById('t-kvkk-l').classList.toggle('has-err',!k.checked);if(bad||!k.checked)return;
+ document.getElementById('wiz').classList.add('is-sent')});
+geri.addEventListener('click',function(){go(n-1)});
+document.getElementById('pick').addEventListener('change',function(){document.getElementById('pick-f').classList.remove('has-err')});
+</script>
+</body>
+</html>

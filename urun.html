@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ürün | Meltem Demirel Sigorta</title>
+<meta name="description" content="Sigorta ürünü, teminatlar ve teklif.">
+<meta name="theme-color" content="#17233F">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="urun">
+<header id="site-header"></header>
+<main id="icerik">
+
+<section class="page-head"><div class="wrap"><div class="crumbs"><a href="index.html">Ana sayfa</a> / <a id="u-tip" href="bireysel.html">Bireysel</a> / <span id="u-crumb"></span></div>
+<h1 id="u-h1"></h1><p id="u-ozet"></p></div></section>
+<section class="section" style="padding-top:48px"><div class="wrap detail">
+<div>
+<h2 style="font-size:1.4rem">Neleri kapsar?</h2>
+<ul class="cover" id="u-cover"></ul>
+<p class="muted" style="font-size:.9rem">Teminatlar sigorta şirketine ve seçilen pakete göre değişir. Karşılaştırmada her şirketin teminatlarını tek tek gösteriyoruz.</p>
+<h2 style="font-size:1.4rem;margin-top:48px">Sıkça sorulan sorular</h2>
+<div class="acc" id="u-sss"></div>
+</div>
+<aside class="panel sticky">
+<h3 style="font-size:1.25rem">Bu ürün için teklif alın</h3><p class="muted" style="font-size:.95rem">Bilgilerinizi bırakın, teklifleri karşılaştırıp sizi arayalım.</p>
+<form class="form" data-basit novalidate>
+<div class="field"><label for="hq-ad">Ad soyad</label><input id="hq-ad" autocomplete="name" required><div class="err">Adınızı yazın.</div></div>
+<div class="field"><label for="hq-tel">Telefon</label><input id="hq-tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="05xx xxx xx xx" required><div class="err">Geçerli bir telefon numarası yazın.</div></div>
+<label class="check"><input type="checkbox" required> <span><a href="#">KVKK aydınlatma metnini</a> okudum, benimle iletişime geçilmesini kabul ediyorum.</span><span class="err">Devam etmek için onay kutusunu işaretleyin.</span></label>
+<button class="btn btn-primary" type="submit">Teklif iste</button></form>
+<div class="success"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><h3>Talebiniz alındı</h3><p class="muted">En kısa sürede sizi arayacağız. (Taslak: form henüz bir yere gönderilmiyor.)</p></div>
+</aside></div></section>
+
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/site.js"></script>
+<script>
+window.addEventListener("hashchange",function(){location.reload()});
+var q=decodeURIComponent(location.hash.slice(1))||'kasko',all=MD.urunler.bireysel.map(function(u){u.tip='bireysel';return u}).concat(MD.urunler.kurumsal.map(function(u){u.tip='kurumsal';return u}));
+var u=all.filter(function(x){return x.id===q})[0]||all[1];
+document.title=u.ad+' | Meltem Demirel Sigorta';
+document.getElementById('u-h1').textContent=u.ad;document.getElementById('u-crumb').textContent=u.ad;document.getElementById('u-ozet').textContent=u.ozet;
+var t=document.getElementById('u-tip');t.textContent=u.tip==='bireysel'?'Bireysel':'Kurumsal';t.href=u.tip+'.html';
+var C={arac:['Çarpma ve çarpışma','Yangın ve hırsızlık','Doğal afetler','Cam kırılması','İkame araç (pakete göre)','Yol yardım ve çekici'],konut:['Yangın ve yıldırım','Su baskını ve sızıntı','Hırsızlık','Deprem (ek teminat)','Cam kırılması','Komşuya verilen zararlar'],saglik:['Yatarak tedaviler','Ayakta tedaviler (pakete göre)','Ameliyat giderleri','Tahlil ve görüntüleme','Doğum (pakete göre)','Anlaşmalı hastane ağı'],seyahat:['Yurt dışı tedavi giderleri','Acil nakil','Bagaj kaybı (pakete göre)','Seyahat iptali (pakete göre)'],hayat:['Vefat','Kalıcı sakatlık','Tedavi giderleri (pakete göre)','Birikim ve devlet katkısı (BES)'],diger:['Kaza ve hasar','Hırsızlık','Üçüncü kişilere verilen zarar','Tedavi / onarım giderleri']};
+var cov=C[u.kat]||['Yangın ve doğal afetler','Hırsızlık','Üçüncü şahıslara karşı sorumluluk','İş durması kayıpları (pakete göre)','Makine ve ekipman','Cam kırılması'];
+document.getElementById('u-cover').innerHTML=cov.map(function(c){return '<li>'+MD.icon('check')+c+'</li>'}).join('');
+var S=[[u.ad+' fiyatı neye göre belirlenir?','Fiyat; sigortalanan varlığın değeri, risk bilgileri, geçmiş hasarlar ve seçilen teminatlara göre şirketten şirkete değişir. Bu yüzden 25 şirketi karşılaştırıyoruz.'],['Teklif almak ücretli mi?','Hayır. Teklif ve karşılaştırma ücretsizdir; poliçe yaptırma zorunluluğunuz yoktur.'],['Poliçem ne zaman başlar?','Ödeme tamamlandıktan sonra poliçede yazan başlangıç tarih ve saatinde yürürlüğe girer.'],['Poliçemde değişiklik yapabilir miyim?','Evet. Adres, araç ya da teminat değişikliği için bizi aramanız yeterli; işlemi şirketle biz yürütürüz.']];
+document.getElementById('u-sss').innerHTML=S.map(function(s,i){return '<div class="acc-item"><button class="acc-btn" aria-expanded="false" aria-controls="s'+i+'">'+s[0]+MD.icon('chevron')+'</button><div class="acc-body" id="s'+i+'"><div>'+s[1]+'</div></div></div>'}).join('');
+</script>
+</body>
+</html>

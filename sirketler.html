@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anlaşmalı Sigorta Şirketleri | Meltem Demirel Sigorta</title>
+<meta name="description" content="Çalıştığımız 25 sigorta şirketi.">
+<meta name="theme-color" content="#17233F">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="sirketler">
+<header id="site-header"></header>
+<main id="icerik">
+<section class="page-head"><div class="wrap"><div class="crumbs"><a href="index.html">Ana sayfa</a> / Anlaşmalı şirketler</div><h1>25 sigorta şirketi, tek adres</h1><p>Türkiye'nin önde gelen sigorta şirketleriyle çalışıyoruz ve tekliflerini sizin için karşılaştırıyoruz.</p></div></section>
+<section class="section" style="padding-top:48px"><div class="wrap">
+<div class="logo-grid" id="lg"></div>
+<p class="muted" style="margin-top:18px;font-size:.88rem">Taslak: liste, acentelik sözleşmelerine göre teyit edilecek.</p>
+</div></section>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/site.js"></script>
+<script>document.getElementById('lg').innerHTML=MD.sirketler.map(function(s){return '<div>'+MD.logo(s)+'</div>'}).join('');</script>
+</body>
+</html>
