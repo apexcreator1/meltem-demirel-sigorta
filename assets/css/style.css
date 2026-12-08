@@ -79,7 +79,13 @@ p { margin: 0 0 1em; }
 .drawer-in .btn { margin-top: 12px; }
 
 /* Hero */
-.hero { position: relative; background: var(--roy); color: #D6DDFB; overflow: hidden; }
+.hero { position: relative; background: var(--roy); color: #D6DDFB; overflow: hidden; isolation: isolate; }
+/* Kalkan fotoğrafı (Wikimedia Commons, Cooty16, CC BY-SA 4.0) + lacivert örtü */
+.hero::before { content: ""; position: absolute; inset: 0; z-index: -2; background: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Kalkan_01.jpg/1920px-Kalkan_01.jpg") 60% 55% / cover no-repeat; animation: heroImg 2.4s var(--ease) both; }
+.hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(16,26,49,.94) 0%, rgba(23,35,63,.86) 38%, rgba(23,35,63,.45) 70%, rgba(23,35,63,.3) 100%); }
+@keyframes heroImg { from { transform: scale(1.06); opacity: .4; } }
+.hero-credit { position: absolute; right: 12px; bottom: 8px; margin: 0; font-size: .7rem; color: rgba(255,255,255,.7); }
+.hero-credit a { color: inherit; }
 .hero .wrap { display: grid; grid-template-columns: 1.15fr .85fr; gap: 64px; align-items: center; padding: clamp(56px, 8vw, 104px) 0; position: relative; }
 .hero h1 { color: #fff; margin-bottom: 20px; }
 .hero h1 span { display: block; }
@@ -303,6 +309,8 @@ p { margin: 0 0 1em; }
   .hero .wrap, .remind, .detail, .why, .split, .listing { grid-template-columns: 1fr; gap: 40px; }
   .hero-arc { width: 62vw; top: 26px; }
   .hero .wrap { padding-top: 104px; }
+  .hero::before { background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Kalkan_01.jpg/960px-Kalkan_01.jpg"); background-position: 30% 50%; }
+  .hero::after { background: linear-gradient(180deg, rgba(16,26,49,.92) 0%, rgba(23,35,63,.8) 55%, rgba(23,35,63,.65) 100%); }
   .mq-item { width: 150px; height: 56px; padding: 0 16px; }
   .mq-item img { max-height: 28px; max-width: 112px; }
   .flow { grid-template-columns: 1fr; gap: 28px; padding: 0 0 0 36px; }

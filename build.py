@@ -67,6 +67,7 @@ index = f"""
       </form>
     </div>
   </div>
+  <p class="hero-credit">Kalkan · Foto: Cooty16, <a href="https://commons.wikimedia.org/wiki/File:Kalkan_01.jpg" rel="noopener">CC BY-SA 4.0</a></p>
 </section>
 {COMPANIES}
 
