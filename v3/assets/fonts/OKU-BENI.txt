@@ -1,5 +1,0 @@
-Yerel yazı tipleri (Google Fonts kullanılmaz — KVKK yurt dışı aktarım):
-- archivo-dar-850.woff2 : Archivo (OFL 1.1), değişken fonttan wdth=62 wght=850 sabit örnek; Latin + Türkçe alt küme. Lisans: OFL-Archivo.txt
-- inter-tight.woff2     : Inter Tight (OFL 1.1), değişken wght 100–900; Latin + Türkçe alt küme.
-  NOT: Inter Tight OFL lisans metni kaynak klasörde (01-logo/_kaynak/fonts/) yok; yayından önce eklenmeli.
-Kaynak: 01-logo/_kaynak/fonts/. Üretim: fontTools varLib.instancer + pyftsubset --flavor=woff2.

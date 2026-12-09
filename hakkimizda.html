@@ -3,34 +3,361 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hakkımızda | Meltem Demirel Sigorta</title>
-<meta name="description" content="Meltem Demirel Sigorta hakkında.">
+<title>Hakkımızda | Meltem Demirel Sigorta Acenteliği</title>
+<meta name="description" content="Meltem Demirel Sigorta Acenteliği: Kalkan&#x27;da kurulmuş sigorta acenteliği.">
 <meta name="theme-color" content="#17233F">
+<meta name="robots" content="noindex">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="preload" href="assets/fonts/archivo-dar-850.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script>document.documentElement.classList.add("js");if(/[?&]cekim/.test(location.search))document.documentElement.classList.add("cekim");</script>
 </head>
-<body data-page="hakkimizda">
-<header id="site-header"></header>
+<body>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+
+
+<div class="cerez" id="cerez" role="region" aria-label="Çerez tercihi" hidden>
+  <p><strong class="cerez-etiket">Çerezler.</strong> <span class="cerez-tam">Ziyaret istatistikleri gibi isteğe bağlı çerezler için izninizi isteriz. Reddederseniz site aynı şekilde çalışır.</span> <span class="cerez-kisa">Çerezlere izin verir misiniz?</span> <a href="cerez-politikasi.html">Çerez Politikası</a></p>
+  <p class="cerez-durum" data-cerez-durum hidden></p>
+  <div class="cerez-dugmeler">
+    <button type="button" data-cerez="kabul">Kabul et</button>
+    <button type="button" data-cerez="ret">Reddet</button>
+  </div>
+</div>
+
+
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="f-st" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="4.5" result="kalin"/>
+      <feOffset in="kalin" dx="4" dy="6" result="kayik"/>
+      <feFlood class="golge-renk" flood-color="#050A19" flood-opacity=".34"/>
+      <feComposite in2="kayik" operator="in" result="golge"/>
+      <feFlood flood-color="#FFFFFF"/>
+      <feComposite in2="kalin" operator="in" result="kenar"/>
+      <feMerge><feMergeNode in="golge"/><feMergeNode in="kenar"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <symbol id="s-ev" viewBox="0 0 100 100">
+    <path class="f-p" d="M63 22 H73 V42 L63 34 Z"/>
+    <path class="f-p" d="M22 46 L50 22 L78 46 V86 H22 Z"/>
+    <path class="f-b" d="M11 50 L50 15 L89 50 L83 57 L50 28 L17 57 Z"/>
+    <path class="f-b" d="M43 86 V68 Q43 63 48 63 H52 Q57 63 57 68 V86"/>
+    <rect class="f-b" x="28" y="60" width="9" height="9" rx="1.5"/>
+    <rect class="f-b" x="63" y="60" width="9" height="9" rx="1.5"/>
+  </symbol>
+  <symbol id="s-ev-dask" viewBox="0 0 100 100">
+    <path class="f-b" d="M22 46 L50 22 L78 46 V86 H22 Z"/>
+    <path class="f-m" d="M11 50 L50 15 L89 50 L83 57 L50 28 L17 57 Z"/>
+    <path class="f-n" d="M50 36 L44 50 L54 58 L45 72 L50 86"/>
+    <path class="f-n f-ince" d="M54 58 L63 62"/>
+    <rect class="f-g" x="28" y="60" width="9" height="9" rx="1.5"/>
+  </symbol>
+  <symbol id="s-araba" viewBox="0 0 100 100">
+    <path class="f-b" d="M8 66 Q8 55 19 53 L30 39 Q34 33 42 33 H62 Q70 33 75 39 L85 51 Q94 53 94 62 V67 Q94 72 89 72 H13 Q8 72 8 66 Z"/>
+    <path class="f-g" d="M34 51 L40 41 Q42 38 45 38 H53 V51 Z"/>
+    <path class="f-g" d="M58 38 H62 Q66 38 69 41 L76 51 H58 Z"/>
+    <path class="f-n" d="M55 55 V69 M45 59 H50"/>
+    <circle class="f-b" cx="27" cy="72" r="9.5"/><circle class="f-g" cx="27" cy="72" r="3.4"/>
+    <circle class="f-b" cx="74" cy="72" r="9.5"/><circle class="f-g" cx="74" cy="72" r="3.4"/>
+  </symbol>
+  <symbol id="s-tekne" viewBox="0 0 100 100">
+    <path class="f-n" d="M44 12 V52"/>
+    <path class="f-b" d="M47 14 Q68 30 71 50 H47 Z"/>
+    <path class="f-g" d="M41 22 V50 H25 Z"/>
+    <path class="f-b" d="M30 62 V55 Q30 51 34 51 H62 L72 62 Z"/>
+    <path class="f-b" d="M6 62 H94 L82 80 Q80 84 75 84 H25 Q20 84 18 80 Z"/>
+    <path class="f-m" d="M11 68 H89 L86 73 H14 Z"/>
+  </symbol>
+  <symbol id="s-bavul" viewBox="0 0 100 100">
+    <path class="boru" d="M38 25 V13 H62 V25"/><path class="boru-ic" d="M38 25 V13 H62 V25"/>
+    <rect class="f-b" x="22" y="23" width="56" height="62" rx="9"/>
+    <path class="f-n" d="M37 33 V75 M50 33 V75 M63 33 V75"/>
+    <circle class="f-b" cx="33" cy="90" r="4.5"/><circle class="f-b" cx="67" cy="90" r="4.5"/>
+  </symbol>
+  <symbol id="s-dukkan" viewBox="0 0 100 100">
+    <rect class="f-b" x="16" y="42" width="68" height="44"/>
+    <rect class="f-g" x="23" y="55" width="25" height="18" rx="2"/>
+    <rect class="f-b" x="56" y="55" width="20" height="31"/>
+    <path class="f-b" d="M12 26 H88 L92 42 H8 Z"/>
+    <path class="f-m" d="M27.2 26 H42.4 L41.6 42 H24.8 Z"/>
+    <path class="f-m" d="M57.6 26 H72.8 L75.2 42 H58.4 Z"/>
+    <path class="f-b" d="M8 42 Q12.2 50 16.4 42 Q20.6 50 24.8 42 Q29 50 33.2 42 Q37.4 50 41.6 42 Q45.8 50 50 42 Q54.2 50 58.4 42 Q62.6 50 66.8 42 Q71 50 75.2 42 Q79.4 50 83.6 42 Q87.8 50 92 42 Z"/>
+  </symbol>
+  <symbol id="s-anahtar" viewBox="0 0 100 100">
+    <path class="f-b" fill-rule="evenodd" d="M50 6 A16 16 0 1 1 50 38 A16 16 0 1 1 50 6 Z M50 15 A7 7 0 1 0 50 29 A7 7 0 1 0 50 15 Z"/>
+    <path class="f-b" d="M45 37 H55 V60 H64 V67 H55 V72 H61 V79 H55 V88 L50 94 L45 88 Z"/>
+    <rect class="f-g" x="42" y="35" width="16" height="7" rx="2"/>
+    <path class="f-n f-ince" d="M50 47 V84"/>
+  </symbol>
+  <symbol id="s-takvim" viewBox="0 0 100 100">
+    <rect class="f-b" x="12" y="20" width="76" height="70" rx="7"/>
+    <path class="f-p" d="M12 27 Q12 20 19 20 H81 Q88 20 88 27 V40 H12 Z"/>
+    <rect class="f-g" x="27" y="10" width="8" height="18" rx="4"/><rect class="f-g" x="65" y="10" width="8" height="18" rx="4"/>
+    <rect class="f-g" x="22" y="49" width="12" height="10" rx="2"/><rect class="f-g" x="44" y="49" width="12" height="10" rx="2"/><rect class="f-g" x="66" y="49" width="12" height="10" rx="2"/>
+    <rect class="f-g" x="22" y="68" width="12" height="10" rx="2"/><rect class="f-m" x="44" y="66" width="14" height="14" rx="3"/>
+    <path class="f-n" d="M47 73 L50.5 76.5 L56 69"/>
+  </symbol>
+  <symbol id="s-koni" viewBox="0 0 100 100">
+    <path class="f-b" d="M43 14 H57 L71 80 H29 Z"/>
+    <path class="f-m" d="M38.6 35 H61.4 L64 47 H36 Z"/>
+    <path class="f-m" d="M33.6 58 H66.4 L68.6 68 H31.4 Z"/>
+    <rect class="f-b" x="17" y="79" width="66" height="9" rx="3"/>
+  </symbol>
+  <symbol id="s-ilkyardim" viewBox="0 0 100 100">
+    <path class="boru" d="M38 31 V21 H62 V31"/><path class="boru-ic" d="M38 31 V21 H62 V31"/>
+    <rect class="f-b" x="12" y="29" width="76" height="56" rx="10"/>
+    <path class="f-m" d="M45 45 H55 V53 H64 V63 H55 V72 H45 V63 H36 V53 H45 Z"/>
+  </symbol>
+  <symbol id="s-kalp" viewBox="0 0 100 100">
+    <path class="f-b" d="M50 86 L19 55 Q6 41 15 27 Q27 12 43 22 L50 28 L57 22 Q73 12 85 27 Q94 41 81 55 Z"/>
+    <path class="f-n" d="M24 36 Q27 28 35 27"/>
+    <circle class="f-m" cx="76" cy="74" r="13"/><circle class="f-n f-ince" cx="76" cy="74" r="7"/>
+  </symbol>
+  <symbol id="s-otel" viewBox="0 0 100 100">
+    <rect class="f-b" x="24" y="16" width="52" height="72" rx="3"/>
+    <rect class="f-m" x="20" y="10" width="60" height="9" rx="2"/>
+    <rect class="f-g" x="31" y="27" width="10" height="9" rx="1"/><rect class="f-g" x="45" y="27" width="10" height="9" rx="1"/><rect class="f-g" x="59" y="27" width="10" height="9" rx="1"/>
+    <rect class="f-g" x="31" y="42" width="10" height="9" rx="1"/><rect class="f-g" x="45" y="42" width="10" height="9" rx="1"/><rect class="f-g" x="59" y="42" width="10" height="9" rx="1"/>
+    <rect class="f-g" x="31" y="57" width="10" height="9" rx="1"/><rect class="f-g" x="59" y="57" width="10" height="9" rx="1"/>
+    <path class="f-m" d="M43 88 V70 H57 V88"/>
+  </symbol>
+  <symbol id="s-canta" viewBox="0 0 100 100">
+    <path class="boru" d="M38 33 V22 H62 V33"/><path class="boru-ic" d="M38 33 V22 H62 V33"/>
+    <rect class="f-b" x="10" y="31" width="80" height="53" rx="9"/>
+    <path class="f-n" d="M10 52 H90"/>
+    <rect class="f-m" x="43" y="46" width="14" height="12" rx="2"/>
+  </symbol>
+  <symbol id="s-terazi" viewBox="0 0 100 100">
+    <rect class="f-b" x="46" y="22" width="8" height="62"/>
+    <rect class="f-b" x="30" y="82" width="40" height="8" rx="3"/>
+    <path class="f-n f-ince" d="M20 29 L9 58 M20 29 L31 58 M80 29 L69 58 M80 29 L91 58"/>
+    <rect class="f-b" x="14" y="23" width="72" height="7" rx="3.5"/>
+    <circle class="f-m" cx="50" cy="19" r="5"/>
+    <path class="f-g" d="M5 58 H35 Q35 71 20 71 Q5 71 5 58 Z"/>
+    <path class="f-g" d="M65 58 H95 Q95 71 80 71 Q65 71 65 58 Z"/>
+  </symbol>
+  <symbol id="s-baret" viewBox="0 0 100 100">
+    <path class="f-b" d="M16 68 Q16 32 50 30 Q84 32 84 68 Z"/>
+    <path class="f-m" d="M43 31 Q50 29 57 31 V68 H43 Z"/>
+    <rect class="f-b" x="7" y="65" width="86" height="11" rx="5.5"/>
+  </symbol>
+  <symbol id="s-kamyon" viewBox="0 0 100 100">
+    <rect class="f-b" x="5" y="28" width="60" height="42" rx="3"/>
+    <path class="f-n f-ince" d="M20 36 V62 M35 36 V62 M50 36 V62"/>
+    <path class="f-m" d="M65 40 H80 Q83 40 85 43 L95 56 V70 H65 Z"/>
+    <path class="f-b" d="M70 45 H79 L86 55 H70 Z"/>
+    <circle class="f-b" cx="22" cy="72" r="8.5"/><circle class="f-g" cx="22" cy="72" r="3"/>
+    <circle class="f-b" cx="80" cy="72" r="8.5"/><circle class="f-g" cx="80" cy="72" r="3"/>
+  </symbol>
+  <symbol id="s-kilit" viewBox="0 0 100 100">
+    <path class="boru" d="M34 47 V35 Q34 19 50 19 Q66 19 66 35 V47"/><path class="boru-ic" d="M34 47 V35 Q34 19 50 19 Q66 19 66 35 V47"/>
+    <rect class="f-b" x="22" y="44" width="56" height="42" rx="9"/>
+    <path class="f-m" d="M50 55 A6 6 0 0 1 54 65.5 L56 76 H44 L46 65.5 A6 6 0 0 1 50 55 Z"/>
+  </symbol>
+  <symbol id="s-motor" viewBox="0 0 100 100">
+    <path class="f-n" d="M64 34 L74 66"/>
+    <path class="f-b" d="M58 30 H70 Q73 30 73 33 V36 H58 Z"/>
+    <path class="f-m" d="M30 50 Q32 44 40 44 H60 Q66 44 68 52 L70 60 H28 Z"/>
+    <path class="f-b" d="M14 62 Q16 56 24 56 H72 L80 64 Q86 66 86 72 H14 Z"/>
+    <rect class="f-g" x="28" y="38" width="22" height="7" rx="3.5"/>
+    <circle class="f-b" cx="24" cy="74" r="11"/><circle class="f-g" cx="24" cy="74" r="4"/>
+    <circle class="f-b" cx="76" cy="74" r="11"/><circle class="f-g" cx="76" cy="74" r="4"/>
+    <circle class="f-p" cx="84" cy="56" r="5"/>
+  </symbol>
+  <symbol id="s-dunya" viewBox="0 0 100 100">
+    <path class="f-n" d="M20 44 A30 30 0 0 0 76 66"/>
+    <path class="f-b" d="M48 76 V84"/>
+    <rect class="f-g" x="32" y="82" width="34" height="9" rx="4.5"/>
+    <circle class="f-m" cx="48" cy="44" r="27"/>
+    <path class="f-b" d="M34 26 Q42 22 48 26 Q46 34 40 34 Q38 40 32 40 Q26 36 28 30 Z"/>
+    <path class="f-b" d="M52 40 Q60 36 66 42 Q70 50 64 58 Q58 64 54 58 Q56 50 50 48 Z"/>
+    <path class="f-n f-ince" d="M24 52 Q48 60 72 46"/>
+  </symbol>
+  <symbol id="s-hap" viewBox="0 0 100 100">
+    <g transform="rotate(-38 46 50)">
+      <path class="f-b" d="M46 34 H28 Q14 34 14 50 Q14 66 28 66 H46 Z"/>
+      <path class="f-m" d="M46 34 H64 Q78 34 78 50 Q78 66 64 66 H46 Z"/>
+      <path class="f-n f-ince" d="M22 44 Q24 40 30 40"/>
+    </g>
+    <circle class="f-p" cx="76" cy="76" r="13"/>
+    <path class="f-n f-ince" d="M68 76 H84"/>
+  </symbol>
+  <symbol id="s-pasaport" viewBox="0 0 100 100">
+    <rect class="f-m" x="22" y="10" width="56" height="80" rx="6"/>
+    <path class="f-n" d="M30 10 V90" style="stroke-width:2"/>
+    <circle class="f-b" cx="53" cy="42" r="14"/>
+    <path class="f-n f-ince" d="M39 42 H67 M53 28 Q45 42 53 56 M53 28 Q61 42 53 56"/>
+    <rect class="f-b" x="40" y="66" width="26" height="6" rx="3"/>
+    <rect class="f-p" x="40" y="76" width="16" height="5" rx="2.5"/>
+  </symbol>
+  <symbol id="s-bant" viewBox="0 0 100 100">
+    <g transform="rotate(-32 50 50)">
+      <rect class="f-p" x="6" y="34" width="88" height="32" rx="16"/>
+      <rect class="f-b" x="34" y="34" width="32" height="32"/>
+      <circle class="f-n f-ince" cx="43" cy="44" r="1.6"/><circle class="f-n f-ince" cx="57" cy="44" r="1.6"/>
+      <circle class="f-n f-ince" cx="50" cy="50" r="1.6"/>
+      <circle class="f-n f-ince" cx="43" cy="56" r="1.6"/><circle class="f-n f-ince" cx="57" cy="56" r="1.6"/>
+    </g>
+  </symbol>
+  <symbol id="s-kumbara" viewBox="0 0 100 100">
+    <circle class="f-m" cx="47" cy="17" r="11"/><path class="f-n f-ince" d="M47 11 V23"/>
+    <rect class="f-b" x="26" y="70" width="12" height="18" rx="3"/>
+    <rect class="f-b" x="60" y="70" width="12" height="18" rx="3"/>
+    <path class="f-p" d="M60 36 L67 21 L76 40 Z"/>
+    <path class="f-p" d="M48 32 C70 32 82 42 84 52 H90 Q94 52 94 57 V64 Q94 69 89 69 H83 C79 76 70 82 48 82 C26 82 12 70 12 57 C12 43 26 32 48 32 Z"/>
+    <path class="f-n" d="M38 42 H56"/>
+    <circle class="f-n f-ince" cx="71" cy="52" r="1.6"/>
+    <path class="f-n f-ince" d="M12 56 Q5 56 6 50 Q7 46 11 48"/>
+  </symbol>
+  <symbol id="s-pati" viewBox="0 0 100 100">
+    <path class="f-b" d="M50 50 Q66 50 74 66 Q80 80 68 84 Q58 86 50 82 Q42 86 32 84 Q20 80 26 66 Q34 50 50 50 Z"/>
+    <ellipse class="f-b" cx="22" cy="44" rx="9" ry="12" transform="rotate(-20 22 44)"/>
+    <ellipse class="f-b" cx="40" cy="26" rx="9" ry="12" transform="rotate(-6 40 26)"/>
+    <ellipse class="f-b" cx="60" cy="26" rx="9" ry="12" transform="rotate(6 60 26)"/>
+    <ellipse class="f-b" cx="78" cy="44" rx="9" ry="12" transform="rotate(20 78 44)"/>
+    <path class="f-p" d="M50 60 Q60 60 64 70 Q66 76 58 76 Q54 76 50 74 Q46 76 42 76 Q34 76 36 70 Q40 60 50 60 Z"/>
+  </symbol>
+  <symbol id="s-telefon" viewBox="0 0 100 100">
+    <rect class="f-b" x="27" y="6" width="46" height="88" rx="10"/>
+    <rect class="f-m" x="33" y="16" width="34" height="62" rx="3"/>
+    <path class="f-n" d="M44 16 L52 34 L44 46 L56 62" style="stroke:#fff;stroke-width:2.4"/>
+    <rect class="f-g" x="42" y="84" width="16" height="4" rx="2"/>
+  </symbol>
+  <symbol id="s-filo" viewBox="0 0 100 100">
+    <use href="#s-araba" transform="translate(26 -4) scale(.72)"/>
+    <use href="#s-araba" transform="translate(-2 26) scale(.76)"/>
+  </symbol>
+  <symbol id="s-zil" viewBox="0 0 100 100">
+    <path class="f-n" d="M16 30 Q9 42 14 56 M84 30 Q91 42 86 56"/>
+    <circle class="f-g" cx="50" cy="84" r="8"/>
+    <path class="f-b" d="M24 72 Q24 30 50 22 Q76 30 76 72 Z"/>
+    <path class="f-n f-ince" d="M36 40 Q38 32 46 29"/>
+    <rect class="f-m" x="16" y="68" width="68" height="11" rx="5.5"/>
+    <circle class="f-p" cx="50" cy="17" r="6"/>
+  </symbol>
+  <symbol id="s-mesaj" viewBox="0 0 100 100">
+    <path class="f-b" d="M50 10 C74 10 92 26 92 46 C92 66 74 82 50 82 Q42 82 35 80 L14 90 L20 72 Q8 61 8 46 C8 26 26 10 50 10 Z"/>
+    <circle class="f-m" cx="32" cy="46" r="6"/><circle class="f-m" cx="50" cy="46" r="6"/><circle class="f-p" cx="68" cy="46" r="6"/>
+  </symbol>
+  <symbol id="i-ok" viewBox="0 0 20 20"><path d="M5.5 14.5 14.5 5.5M7 5.5h7.5V13"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2.6a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.7-1.2A9.4 9.4 0 1 0 12 2.6Z" fill="none" stroke="#fff" stroke-width="1.9"/><path d="M8.7 7.3c.3-.3.8-.3 1 .1l.9 1.8c.2.3.1.7-.2 1l-.6.6c.6 1.3 1.6 2.3 2.9 2.9l.6-.6c.3-.3.7-.4 1-.2l1.8.9c.4.2.4.7.1 1l-.9.9c-.6.6-1.6.7-2.4.3a10 10 0 0 1-4.8-4.8c-.4-.8-.3-1.8.3-2.4Z" fill="#fff"/></symbol>
+  <symbol id="i-foto" viewBox="0 0 24 24"><path d="M3 8h3.2l1.9-2.8h7.8L17.8 8H21v11H3z"/><circle cx="12" cy="13.3" r="3.8"/></symbol>
+</svg>
+
+<header class="ust" id="ust">
+  <a class="logo" href="index.html"><img src="assets/img/logo-koyu.svg" alt="Meltem Demirel Sigorta Acenteliği, ana sayfa" width="680" height="246"></a>
+  <nav class="menu" id="menu" aria-label="Ana menü">
+    <a href="bireysel.html">Bireysel</a>
+    <a href="kurumsal.html">Kurumsal</a>
+    <a href="sirketler.html">Anlaşmalı Şirketler</a>
+    <a href="hakkimizda.html" aria-current="page">Hakkımızda</a>
+    <a href="iletisim.html">İletişim</a>
+    <a class="mobil-wa" href="https://wa.me/905397232524">WhatsApp'tan yazın</a>
+  </nav>
+  <div class="ust-hap">
+    <a class="hap hap--wa" href="https://wa.me/905397232524">WhatsApp</a>
+    <a class="hap" href="teklif-al.html">Teklif al</a>
+  </div>
+  <button class="menu-dugme" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menüyü aç">
+    <svg viewBox="0 0 20 20" aria-hidden="true"><path class="ac" d="M3 6h14M3 10h14M3 14h14"/><path class="kapa" d="M5 5l10 10M15 5L5 15"/></svg>
+  </button>
+</header>
+
 <main id="icerik">
-<section class="page-head"><div class="wrap"><div class="crumbs"><a href="index.html">Ana sayfa</a> / Hakkımızda</div><h1>Sigortanız tanıdık ellerde</h1><p>Meltem Demirel Sigorta, Kalkan merkezli, 25 sigorta şirketiyle çalışan bir sigorta acentesidir.</p></div></section>
-<section class="section" style="padding-top:48px"><div class="wrap split">
-<div class="photo">Meltem Demirel fotoğrafı</div>
-<div><h2>Merhaba, ben Meltem.</h2>
-<p>Bu bölüme Meltem Hanım'ın kendi hikâyesi gelecek: sigortacılığa nasıl başladığı, neden kendi acentesini kurduğu ve müşterilerine nasıl yaklaştığı. (Taslak metin)</p>
-<p>Amacımız basit: sigortayı anlaşılır kılmak ve size gerçekten uygun güvenceyi bulmak.</p>
-<div class="values" style="margin-top:32px">
-<div><h3>Şeffaflık</h3><p>Teminatı, muafiyeti ve istisnayı imzadan önce anlatırız.</p></div>
-<div><h3>Tarafsızlık</h3><p>Tek bir şirketi değil, size en uygun olanı öneririz.</p></div>
-<div><h3>Ulaşılabilirlik</h3><p>Telefonunuza biz çıkarız, sizi beklemeye almayız.</p></div>
-<div><h3>Süreklilik</h3><p>Poliçe bitince değil, her yıl yanınızdayız.</p></div>
-</div></div>
-</div></section>
+<header class="sayfa-bas">
+  <div class="kap"><div class="yazi">
+    <nav class="konum" aria-label="Bulunduğunuz yer"><ol><li><a href="index.html">Ana sayfa</a></li><li aria-current="page">Hakkımızda</li></ol></nav>
+    <h1 class="dev-baslik">Hakkımızda</h1>
+    <p class="on">Kalkan'da kurulmuş bir sigorta acenteliği. Sigortanızı tanıdığınız biri yapsın diye.</p>
+  </div></div>
+  <div class="bas-sahne" aria-hidden="true"><svg viewBox="0 0 640 440" preserveAspectRatio="xMaxYMax meet" focusable="false"><rect class="sahne-duvar" x="110" y="150" width="530" height="320"/><path class="sahne-sag" d="M330 60 L640 150 V168 L330 112 Z"/><path class="sahne-sol" d="M60 150 L330 60 V112 L60 168 Z"/><g class="sarkac" style="transform-origin:360px 120px;--gec:0ms"><path class="ip" d="M360 120 L360 214"/><path class="ip-ic" d="M360 120 L360 214"/><use class="sticker" href="#s-anahtar" x="265" y="185" width="190" height="190" transform="rotate(14 360 280)"/></g><circle class="civi" cx="360" cy="120" r="5"/><circle class="civi-ic" cx="360" cy="120" r="1.8"/></svg></div>
+</header>
+<section class="bolum">
+  <div class="kap iki-sutun">
+    <figure class="foto-alan " style="--oran:4 / 5"><div class="foto-yer"><svg aria-hidden="true"><use href="#i-foto"/></svg></div><figcaption class="foto-etiket"><span>Fotoğraf yer tutucusu · Meltem Hanım portre</span></figcaption></figure>
+    <div class="metin-blok">
+      <h2>Merhaba, ben Meltem Demirel.</h2>
+      <p class="yer-metin">[Meltem Hanım'ın hikâyesi eklenecek: sigortacılığa nasıl başladığı, neden kendi acentesini kurduğu, Kalkan'la bağı. Kendi sözleriyle, kısa.]</p>
+      <p>Meltem Demirel Sigorta Acenteliği; bireyler, esnaf ve işletmeler için anlaşmalı sigorta şirketlerinden teklif alır, seçenekleri sade bir dille anlatır.</p>
+    </div>
+  </div>
+</section>
+<section class="bolum buz acik-zemin" aria-labelledby="ilke-baslik">
+  <div class="kap">
+    <div class="bolum-bas"><h2 id="ilke-baslik">Nasıl çalışırız?</h2><p>Hangi poliçe olursa olsun, aynı dört şey.</p></div>
+    <ul class="ilkeler"><li><svg class="st" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use class="sticker" href="#s-terazi"/></svg><h3>Teklifler yan yana</h3><p>Ürününüze uygun teklifleri anlaşmalı şirketlerimizden alır, teminat farklarıyla birlikte önünüze koyarız.</p></li><li><svg class="st" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use class="sticker" href="#s-mesaj"/></svg><h3>Sade dil</h3><p>Teminatı, muafiyeti ve istisnaları imzadan önce anlaşılır biçimde anlatırız.</p></li><li><svg class="st" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use class="sticker" href="#s-zil"/></svg><h3>Yenilemeyi biz hatırlatırız</h3><p>İzin verirseniz poliçenizin bitiş tarihini takip eder, süresi dolmadan size haber veririz.</p></li><li><svg class="st" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use class="sticker" href="#s-ilkyardim"/></svg><h3>Hasarda yanınızda</h3><p>Hasarda şirketinizin 7/24 hattına yönlendirir, dosyanızı sizinle birlikte takip ederiz.</p></li></ul>
+  </div>
+</section>
+<section class="bolum">
+  <div class="kap iki-sutun">
+    <div class="metin-blok">
+      <h2>Kalkan'da, yanı başınızda.</h2>
+      <p>Ofisimiz Kalkan'da. Açık adres: <span class="eklenecek">[eklenecek]</span></p>
+      <p><a class="bag" href="iletisim.html">İletişim bilgileri <svg class="ok" aria-hidden="true"><use href="#i-ok"/></svg></a></p>
+    </div>
+    <figure class="foto-alan " style="--oran:16 / 10"><div class="foto-yer"><svg aria-hidden="true"><use href="#i-foto"/></svg></div><figcaption class="foto-etiket"><span>Fotoğraf yer tutucusu · Kalkan limanı</span></figcaption></figure>
+  </div>
+</section>
+<section class="bolum bolum--ince"><div class="kap"><div class="serit-cta">
+  <div><h2>Sorunuz mu var?</h2><p>Bir mesaj yeter; neyi sigortalatmak istediğinizi yazın, gerisini birlikte konuşalım.</p></div>
+  <div class="eylem"><a class="hap hap--dolu" href="teklif-al.html">Teklif al <svg class="ok" aria-hidden="true"><use href="#i-ok"/></svg></a><a class="hap" href="https://wa.me/905397232524?text=Merhaba%2C%20sigorta%20teklifi%20almak%20istiyorum.">WhatsApp'tan yazın</a></div>
+</div></div></section>
 </main>
-<footer id="site-footer"></footer>
-<script src="assets/js/data.js"></script>
-<script src="assets/js/site.js"></script>
+
+
+<footer class="alt">
+  <div class="kap">
+    <div class="alt-ust">
+      <div class="alt-logo">
+        <img src="assets/img/logo-koyu.svg" alt="Meltem Demirel Sigorta Acenteliği" width="680" height="246" loading="lazy">
+        <p>Doğru sigorta, güvenilir hizmet.</p>
+      </div>
+      <div>
+        <h2>İletişim</h2>
+        <ul>
+          <li><a href="tel:+905397232524">0 (539) 723 25 24</a></li>
+          <li><a href="https://wa.me/905397232524">WhatsApp</a></li>
+          <li>E-posta: <a href="mailto:sigorta@meltemdemirel.com">sigorta@meltemdemirel.com</a></li>
+          <li>Kalkan, Kaş / Antalya<br>Açık adres: <span class="eklenecek">[eklenecek]</span></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Sayfalar</h2>
+        <ul>
+          <li><a href="bireysel.html">Bireysel sigortalar</a></li>
+          <li><a href="kurumsal.html">Kurumsal sigortalar</a></li>
+          <li><a href="teklif-al.html">Teklif al</a></li>
+          <li><a href="police-hatirlatma.html">Poliçe hatırlatma</a></li>
+          <li><a href="sirketler.html">Anlaşmalı şirketler</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </div>
+      <div>
+        
+        <h2>Yasal</h2>
+        <ul>
+          <li><a href="kvkk-aydinlatma-metni.html">KVKK Aydınlatma Metni</a></li>
+          <li><a href="cerez-politikasi.html">Çerez Politikası</a></li>
+          <li class="js-goster"><button class="alt-bag" type="button" data-cerez-ac aria-controls="cerez">Çerez tercihleri</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="alt-yasal">
+      <span>© 2026 Meltem Demirel Sigorta Acenteliği</span>
+      <span>Sigorta Acenteliği · Kalkan</span>
+      <span>Poliçeler anlaşmalı sigorta şirketleri tarafından düzenlenir.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/905397232524" aria-label="WhatsApp'tan yazın">
+  <span class="d"><svg aria-hidden="true"><use href="#i-wa"/></svg></span><span class="w-yazi">WhatsApp</span>
+</a>
+
+<script src="assets/js/site.js" defer></script>
 
 </body>
 </html>

@@ -3,107 +3,534 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Meltem Demirel Sigorta — Doğru sigorta, güvenilir hizmet</title>
-<meta name="description" content="Kalkan, Kaş ve Fethiye'de 25 sigorta şirketiyle çalışan sigorta acentesi. Kasko, trafik, DASK, sağlık ve iş yeri sigortası teklifleri.">
+<title>Meltem Demirel Sigorta Acenteliği · Kalkan, Kaş</title>
+<meta name="description" content="Kalkan&#x27;da sigorta acenteliği: anlaşmalı sigorta şirketlerinden kasko, trafik, konut, DASK, sağlık, tekne ve iş yeri teklifleri. Meltem Demirel ile doğrudan görüşün.">
 <meta name="theme-color" content="#17233F">
+<meta name="robots" content="noindex">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="preload" href="assets/fonts/archivo-dar-850.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script>document.documentElement.classList.add("js");if(/[?&]cekim/.test(location.search))document.documentElement.classList.add("cekim");</script>
 </head>
-<body data-page="anasayfa">
-<header id="site-header"></header>
+<body>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+
+
+<div class="cerez" id="cerez" role="region" aria-label="Çerez tercihi" hidden>
+  <p><strong class="cerez-etiket">Çerezler.</strong> <span class="cerez-tam">Ziyaret istatistikleri gibi isteğe bağlı çerezler için izninizi isteriz. Reddederseniz site aynı şekilde çalışır.</span> <span class="cerez-kisa">Çerezlere izin verir misiniz?</span> <a href="cerez-politikasi.html">Çerez Politikası</a></p>
+  <p class="cerez-durum" data-cerez-durum hidden></p>
+  <div class="cerez-dugmeler">
+    <button type="button" data-cerez="kabul">Kabul et</button>
+    <button type="button" data-cerez="ret">Reddet</button>
+  </div>
+</div>
+
+
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="f-st" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="4.5" result="kalin"/>
+      <feOffset in="kalin" dx="4" dy="6" result="kayik"/>
+      <feFlood class="golge-renk" flood-color="#050A19" flood-opacity=".34"/>
+      <feComposite in2="kayik" operator="in" result="golge"/>
+      <feFlood flood-color="#FFFFFF"/>
+      <feComposite in2="kalin" operator="in" result="kenar"/>
+      <feMerge><feMergeNode in="golge"/><feMergeNode in="kenar"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <symbol id="s-ev" viewBox="0 0 100 100">
+    <path class="f-p" d="M63 22 H73 V42 L63 34 Z"/>
+    <path class="f-p" d="M22 46 L50 22 L78 46 V86 H22 Z"/>
+    <path class="f-b" d="M11 50 L50 15 L89 50 L83 57 L50 28 L17 57 Z"/>
+    <path class="f-b" d="M43 86 V68 Q43 63 48 63 H52 Q57 63 57 68 V86"/>
+    <rect class="f-b" x="28" y="60" width="9" height="9" rx="1.5"/>
+    <rect class="f-b" x="63" y="60" width="9" height="9" rx="1.5"/>
+  </symbol>
+  <symbol id="s-ev-dask" viewBox="0 0 100 100">
+    <path class="f-b" d="M22 46 L50 22 L78 46 V86 H22 Z"/>
+    <path class="f-m" d="M11 50 L50 15 L89 50 L83 57 L50 28 L17 57 Z"/>
+    <path class="f-n" d="M50 36 L44 50 L54 58 L45 72 L50 86"/>
+    <path class="f-n f-ince" d="M54 58 L63 62"/>
+    <rect class="f-g" x="28" y="60" width="9" height="9" rx="1.5"/>
+  </symbol>
+  <symbol id="s-araba" viewBox="0 0 100 100">
+    <path class="f-b" d="M8 66 Q8 55 19 53 L30 39 Q34 33 42 33 H62 Q70 33 75 39 L85 51 Q94 53 94 62 V67 Q94 72 89 72 H13 Q8 72 8 66 Z"/>
+    <path class="f-g" d="M34 51 L40 41 Q42 38 45 38 H53 V51 Z"/>
+    <path class="f-g" d="M58 38 H62 Q66 38 69 41 L76 51 H58 Z"/>
+    <path class="f-n" d="M55 55 V69 M45 59 H50"/>
+    <circle class="f-b" cx="27" cy="72" r="9.5"/><circle class="f-g" cx="27" cy="72" r="3.4"/>
+    <circle class="f-b" cx="74" cy="72" r="9.5"/><circle class="f-g" cx="74" cy="72" r="3.4"/>
+  </symbol>
+  <symbol id="s-tekne" viewBox="0 0 100 100">
+    <path class="f-n" d="M44 12 V52"/>
+    <path class="f-b" d="M47 14 Q68 30 71 50 H47 Z"/>
+    <path class="f-g" d="M41 22 V50 H25 Z"/>
+    <path class="f-b" d="M30 62 V55 Q30 51 34 51 H62 L72 62 Z"/>
+    <path class="f-b" d="M6 62 H94 L82 80 Q80 84 75 84 H25 Q20 84 18 80 Z"/>
+    <path class="f-m" d="M11 68 H89 L86 73 H14 Z"/>
+  </symbol>
+  <symbol id="s-bavul" viewBox="0 0 100 100">
+    <path class="boru" d="M38 25 V13 H62 V25"/><path class="boru-ic" d="M38 25 V13 H62 V25"/>
+    <rect class="f-b" x="22" y="23" width="56" height="62" rx="9"/>
+    <path class="f-n" d="M37 33 V75 M50 33 V75 M63 33 V75"/>
+    <circle class="f-b" cx="33" cy="90" r="4.5"/><circle class="f-b" cx="67" cy="90" r="4.5"/>
+  </symbol>
+  <symbol id="s-dukkan" viewBox="0 0 100 100">
+    <rect class="f-b" x="16" y="42" width="68" height="44"/>
+    <rect class="f-g" x="23" y="55" width="25" height="18" rx="2"/>
+    <rect class="f-b" x="56" y="55" width="20" height="31"/>
+    <path class="f-b" d="M12 26 H88 L92 42 H8 Z"/>
+    <path class="f-m" d="M27.2 26 H42.4 L41.6 42 H24.8 Z"/>
+    <path class="f-m" d="M57.6 26 H72.8 L75.2 42 H58.4 Z"/>
+    <path class="f-b" d="M8 42 Q12.2 50 16.4 42 Q20.6 50 24.8 42 Q29 50 33.2 42 Q37.4 50 41.6 42 Q45.8 50 50 42 Q54.2 50 58.4 42 Q62.6 50 66.8 42 Q71 50 75.2 42 Q79.4 50 83.6 42 Q87.8 50 92 42 Z"/>
+  </symbol>
+  <symbol id="s-anahtar" viewBox="0 0 100 100">
+    <path class="f-b" fill-rule="evenodd" d="M50 6 A16 16 0 1 1 50 38 A16 16 0 1 1 50 6 Z M50 15 A7 7 0 1 0 50 29 A7 7 0 1 0 50 15 Z"/>
+    <path class="f-b" d="M45 37 H55 V60 H64 V67 H55 V72 H61 V79 H55 V88 L50 94 L45 88 Z"/>
+    <rect class="f-g" x="42" y="35" width="16" height="7" rx="2"/>
+    <path class="f-n f-ince" d="M50 47 V84"/>
+  </symbol>
+  <symbol id="s-takvim" viewBox="0 0 100 100">
+    <rect class="f-b" x="12" y="20" width="76" height="70" rx="7"/>
+    <path class="f-p" d="M12 27 Q12 20 19 20 H81 Q88 20 88 27 V40 H12 Z"/>
+    <rect class="f-g" x="27" y="10" width="8" height="18" rx="4"/><rect class="f-g" x="65" y="10" width="8" height="18" rx="4"/>
+    <rect class="f-g" x="22" y="49" width="12" height="10" rx="2"/><rect class="f-g" x="44" y="49" width="12" height="10" rx="2"/><rect class="f-g" x="66" y="49" width="12" height="10" rx="2"/>
+    <rect class="f-g" x="22" y="68" width="12" height="10" rx="2"/><rect class="f-m" x="44" y="66" width="14" height="14" rx="3"/>
+    <path class="f-n" d="M47 73 L50.5 76.5 L56 69"/>
+  </symbol>
+  <symbol id="s-koni" viewBox="0 0 100 100">
+    <path class="f-b" d="M43 14 H57 L71 80 H29 Z"/>
+    <path class="f-m" d="M38.6 35 H61.4 L64 47 H36 Z"/>
+    <path class="f-m" d="M33.6 58 H66.4 L68.6 68 H31.4 Z"/>
+    <rect class="f-b" x="17" y="79" width="66" height="9" rx="3"/>
+  </symbol>
+  <symbol id="s-ilkyardim" viewBox="0 0 100 100">
+    <path class="boru" d="M38 31 V21 H62 V31"/><path class="boru-ic" d="M38 31 V21 H62 V31"/>
+    <rect class="f-b" x="12" y="29" width="76" height="56" rx="10"/>
+    <path class="f-m" d="M45 45 H55 V53 H64 V63 H55 V72 H45 V63 H36 V53 H45 Z"/>
+  </symbol>
+  <symbol id="s-kalp" viewBox="0 0 100 100">
+    <path class="f-b" d="M50 86 L19 55 Q6 41 15 27 Q27 12 43 22 L50 28 L57 22 Q73 12 85 27 Q94 41 81 55 Z"/>
+    <path class="f-n" d="M24 36 Q27 28 35 27"/>
+    <circle class="f-m" cx="76" cy="74" r="13"/><circle class="f-n f-ince" cx="76" cy="74" r="7"/>
+  </symbol>
+  <symbol id="s-otel" viewBox="0 0 100 100">
+    <rect class="f-b" x="24" y="16" width="52" height="72" rx="3"/>
+    <rect class="f-m" x="20" y="10" width="60" height="9" rx="2"/>
+    <rect class="f-g" x="31" y="27" width="10" height="9" rx="1"/><rect class="f-g" x="45" y="27" width="10" height="9" rx="1"/><rect class="f-g" x="59" y="27" width="10" height="9" rx="1"/>
+    <rect class="f-g" x="31" y="42" width="10" height="9" rx="1"/><rect class="f-g" x="45" y="42" width="10" height="9" rx="1"/><rect class="f-g" x="59" y="42" width="10" height="9" rx="1"/>
+    <rect class="f-g" x="31" y="57" width="10" height="9" rx="1"/><rect class="f-g" x="59" y="57" width="10" height="9" rx="1"/>
+    <path class="f-m" d="M43 88 V70 H57 V88"/>
+  </symbol>
+  <symbol id="s-canta" viewBox="0 0 100 100">
+    <path class="boru" d="M38 33 V22 H62 V33"/><path class="boru-ic" d="M38 33 V22 H62 V33"/>
+    <rect class="f-b" x="10" y="31" width="80" height="53" rx="9"/>
+    <path class="f-n" d="M10 52 H90"/>
+    <rect class="f-m" x="43" y="46" width="14" height="12" rx="2"/>
+  </symbol>
+  <symbol id="s-terazi" viewBox="0 0 100 100">
+    <rect class="f-b" x="46" y="22" width="8" height="62"/>
+    <rect class="f-b" x="30" y="82" width="40" height="8" rx="3"/>
+    <path class="f-n f-ince" d="M20 29 L9 58 M20 29 L31 58 M80 29 L69 58 M80 29 L91 58"/>
+    <rect class="f-b" x="14" y="23" width="72" height="7" rx="3.5"/>
+    <circle class="f-m" cx="50" cy="19" r="5"/>
+    <path class="f-g" d="M5 58 H35 Q35 71 20 71 Q5 71 5 58 Z"/>
+    <path class="f-g" d="M65 58 H95 Q95 71 80 71 Q65 71 65 58 Z"/>
+  </symbol>
+  <symbol id="s-baret" viewBox="0 0 100 100">
+    <path class="f-b" d="M16 68 Q16 32 50 30 Q84 32 84 68 Z"/>
+    <path class="f-m" d="M43 31 Q50 29 57 31 V68 H43 Z"/>
+    <rect class="f-b" x="7" y="65" width="86" height="11" rx="5.5"/>
+  </symbol>
+  <symbol id="s-kamyon" viewBox="0 0 100 100">
+    <rect class="f-b" x="5" y="28" width="60" height="42" rx="3"/>
+    <path class="f-n f-ince" d="M20 36 V62 M35 36 V62 M50 36 V62"/>
+    <path class="f-m" d="M65 40 H80 Q83 40 85 43 L95 56 V70 H65 Z"/>
+    <path class="f-b" d="M70 45 H79 L86 55 H70 Z"/>
+    <circle class="f-b" cx="22" cy="72" r="8.5"/><circle class="f-g" cx="22" cy="72" r="3"/>
+    <circle class="f-b" cx="80" cy="72" r="8.5"/><circle class="f-g" cx="80" cy="72" r="3"/>
+  </symbol>
+  <symbol id="s-kilit" viewBox="0 0 100 100">
+    <path class="boru" d="M34 47 V35 Q34 19 50 19 Q66 19 66 35 V47"/><path class="boru-ic" d="M34 47 V35 Q34 19 50 19 Q66 19 66 35 V47"/>
+    <rect class="f-b" x="22" y="44" width="56" height="42" rx="9"/>
+    <path class="f-m" d="M50 55 A6 6 0 0 1 54 65.5 L56 76 H44 L46 65.5 A6 6 0 0 1 50 55 Z"/>
+  </symbol>
+  <symbol id="s-motor" viewBox="0 0 100 100">
+    <path class="f-n" d="M64 34 L74 66"/>
+    <path class="f-b" d="M58 30 H70 Q73 30 73 33 V36 H58 Z"/>
+    <path class="f-m" d="M30 50 Q32 44 40 44 H60 Q66 44 68 52 L70 60 H28 Z"/>
+    <path class="f-b" d="M14 62 Q16 56 24 56 H72 L80 64 Q86 66 86 72 H14 Z"/>
+    <rect class="f-g" x="28" y="38" width="22" height="7" rx="3.5"/>
+    <circle class="f-b" cx="24" cy="74" r="11"/><circle class="f-g" cx="24" cy="74" r="4"/>
+    <circle class="f-b" cx="76" cy="74" r="11"/><circle class="f-g" cx="76" cy="74" r="4"/>
+    <circle class="f-p" cx="84" cy="56" r="5"/>
+  </symbol>
+  <symbol id="s-dunya" viewBox="0 0 100 100">
+    <path class="f-n" d="M20 44 A30 30 0 0 0 76 66"/>
+    <path class="f-b" d="M48 76 V84"/>
+    <rect class="f-g" x="32" y="82" width="34" height="9" rx="4.5"/>
+    <circle class="f-m" cx="48" cy="44" r="27"/>
+    <path class="f-b" d="M34 26 Q42 22 48 26 Q46 34 40 34 Q38 40 32 40 Q26 36 28 30 Z"/>
+    <path class="f-b" d="M52 40 Q60 36 66 42 Q70 50 64 58 Q58 64 54 58 Q56 50 50 48 Z"/>
+    <path class="f-n f-ince" d="M24 52 Q48 60 72 46"/>
+  </symbol>
+  <symbol id="s-hap" viewBox="0 0 100 100">
+    <g transform="rotate(-38 46 50)">
+      <path class="f-b" d="M46 34 H28 Q14 34 14 50 Q14 66 28 66 H46 Z"/>
+      <path class="f-m" d="M46 34 H64 Q78 34 78 50 Q78 66 64 66 H46 Z"/>
+      <path class="f-n f-ince" d="M22 44 Q24 40 30 40"/>
+    </g>
+    <circle class="f-p" cx="76" cy="76" r="13"/>
+    <path class="f-n f-ince" d="M68 76 H84"/>
+  </symbol>
+  <symbol id="s-pasaport" viewBox="0 0 100 100">
+    <rect class="f-m" x="22" y="10" width="56" height="80" rx="6"/>
+    <path class="f-n" d="M30 10 V90" style="stroke-width:2"/>
+    <circle class="f-b" cx="53" cy="42" r="14"/>
+    <path class="f-n f-ince" d="M39 42 H67 M53 28 Q45 42 53 56 M53 28 Q61 42 53 56"/>
+    <rect class="f-b" x="40" y="66" width="26" height="6" rx="3"/>
+    <rect class="f-p" x="40" y="76" width="16" height="5" rx="2.5"/>
+  </symbol>
+  <symbol id="s-bant" viewBox="0 0 100 100">
+    <g transform="rotate(-32 50 50)">
+      <rect class="f-p" x="6" y="34" width="88" height="32" rx="16"/>
+      <rect class="f-b" x="34" y="34" width="32" height="32"/>
+      <circle class="f-n f-ince" cx="43" cy="44" r="1.6"/><circle class="f-n f-ince" cx="57" cy="44" r="1.6"/>
+      <circle class="f-n f-ince" cx="50" cy="50" r="1.6"/>
+      <circle class="f-n f-ince" cx="43" cy="56" r="1.6"/><circle class="f-n f-ince" cx="57" cy="56" r="1.6"/>
+    </g>
+  </symbol>
+  <symbol id="s-kumbara" viewBox="0 0 100 100">
+    <circle class="f-m" cx="47" cy="17" r="11"/><path class="f-n f-ince" d="M47 11 V23"/>
+    <rect class="f-b" x="26" y="70" width="12" height="18" rx="3"/>
+    <rect class="f-b" x="60" y="70" width="12" height="18" rx="3"/>
+    <path class="f-p" d="M60 36 L67 21 L76 40 Z"/>
+    <path class="f-p" d="M48 32 C70 32 82 42 84 52 H90 Q94 52 94 57 V64 Q94 69 89 69 H83 C79 76 70 82 48 82 C26 82 12 70 12 57 C12 43 26 32 48 32 Z"/>
+    <path class="f-n" d="M38 42 H56"/>
+    <circle class="f-n f-ince" cx="71" cy="52" r="1.6"/>
+    <path class="f-n f-ince" d="M12 56 Q5 56 6 50 Q7 46 11 48"/>
+  </symbol>
+  <symbol id="s-pati" viewBox="0 0 100 100">
+    <path class="f-b" d="M50 50 Q66 50 74 66 Q80 80 68 84 Q58 86 50 82 Q42 86 32 84 Q20 80 26 66 Q34 50 50 50 Z"/>
+    <ellipse class="f-b" cx="22" cy="44" rx="9" ry="12" transform="rotate(-20 22 44)"/>
+    <ellipse class="f-b" cx="40" cy="26" rx="9" ry="12" transform="rotate(-6 40 26)"/>
+    <ellipse class="f-b" cx="60" cy="26" rx="9" ry="12" transform="rotate(6 60 26)"/>
+    <ellipse class="f-b" cx="78" cy="44" rx="9" ry="12" transform="rotate(20 78 44)"/>
+    <path class="f-p" d="M50 60 Q60 60 64 70 Q66 76 58 76 Q54 76 50 74 Q46 76 42 76 Q34 76 36 70 Q40 60 50 60 Z"/>
+  </symbol>
+  <symbol id="s-telefon" viewBox="0 0 100 100">
+    <rect class="f-b" x="27" y="6" width="46" height="88" rx="10"/>
+    <rect class="f-m" x="33" y="16" width="34" height="62" rx="3"/>
+    <path class="f-n" d="M44 16 L52 34 L44 46 L56 62" style="stroke:#fff;stroke-width:2.4"/>
+    <rect class="f-g" x="42" y="84" width="16" height="4" rx="2"/>
+  </symbol>
+  <symbol id="s-filo" viewBox="0 0 100 100">
+    <use href="#s-araba" transform="translate(26 -4) scale(.72)"/>
+    <use href="#s-araba" transform="translate(-2 26) scale(.76)"/>
+  </symbol>
+  <symbol id="s-zil" viewBox="0 0 100 100">
+    <path class="f-n" d="M16 30 Q9 42 14 56 M84 30 Q91 42 86 56"/>
+    <circle class="f-g" cx="50" cy="84" r="8"/>
+    <path class="f-b" d="M24 72 Q24 30 50 22 Q76 30 76 72 Z"/>
+    <path class="f-n f-ince" d="M36 40 Q38 32 46 29"/>
+    <rect class="f-m" x="16" y="68" width="68" height="11" rx="5.5"/>
+    <circle class="f-p" cx="50" cy="17" r="6"/>
+  </symbol>
+  <symbol id="s-mesaj" viewBox="0 0 100 100">
+    <path class="f-b" d="M50 10 C74 10 92 26 92 46 C92 66 74 82 50 82 Q42 82 35 80 L14 90 L20 72 Q8 61 8 46 C8 26 26 10 50 10 Z"/>
+    <circle class="f-m" cx="32" cy="46" r="6"/><circle class="f-m" cx="50" cy="46" r="6"/><circle class="f-p" cx="68" cy="46" r="6"/>
+  </symbol>
+  <symbol id="i-ok" viewBox="0 0 20 20"><path d="M5.5 14.5 14.5 5.5M7 5.5h7.5V13"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2.6a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.7-1.2A9.4 9.4 0 1 0 12 2.6Z" fill="none" stroke="#fff" stroke-width="1.9"/><path d="M8.7 7.3c.3-.3.8-.3 1 .1l.9 1.8c.2.3.1.7-.2 1l-.6.6c.6 1.3 1.6 2.3 2.9 2.9l.6-.6c.3-.3.7-.4 1-.2l1.8.9c.4.2.4.7.1 1l-.9.9c-.6.6-1.6.7-2.4.3a10 10 0 0 1-4.8-4.8c-.4-.8-.3-1.8.3-2.4Z" fill="#fff"/></symbol>
+  <symbol id="i-foto" viewBox="0 0 24 24"><path d="M3 8h3.2l1.9-2.8h7.8L17.8 8H21v11H3z"/><circle cx="12" cy="13.3" r="3.8"/></symbol>
+</svg>
+
+<header class="ust" id="ust">
+  <a class="logo" href="index.html" aria-current="page"><img src="assets/img/logo-koyu.svg" alt="Meltem Demirel Sigorta Acenteliği, ana sayfa" width="680" height="246"></a>
+  <nav class="menu" id="menu" aria-label="Ana menü">
+    <a href="bireysel.html">Bireysel</a>
+    <a href="kurumsal.html">Kurumsal</a>
+    <a href="sirketler.html">Anlaşmalı Şirketler</a>
+    <a href="hakkimizda.html">Hakkımızda</a>
+    <a href="iletisim.html">İletişim</a>
+    <a class="mobil-wa" href="https://wa.me/905397232524">WhatsApp'tan yazın</a>
+  </nav>
+  <div class="ust-hap">
+    <a class="hap hap--wa" href="https://wa.me/905397232524">WhatsApp</a>
+    <a class="hap" href="teklif-al.html">Teklif al</a>
+  </div>
+  <button class="menu-dugme" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menüyü aç">
+    <svg viewBox="0 0 20 20" aria-hidden="true"><path class="ac" d="M3 6h14M3 10h14M3 14h14"/><path class="kapa" d="M5 5l10 10M15 5L5 15"/></svg>
+  </button>
+</header>
+
 <main id="icerik">
+<section class="hero" aria-labelledby="hero-baslik">
+  <h1 class="gizli" id="hero-baslik">Meltem Demirel Sigorta Acenteliği: Kalkan'da ev, araç, tekne ve iş yeri sigortası. Anlaşmalı şirketlerden gelen teklifleri karşılaştırıp size uyanı birlikte seçiyoruz.</h1>
+  <div class="hero-cumle">
+    <p class="buyuk">Neyi güvenceye alalım?</p>
+    <p class="kucuk">Ev, araba, tekne, dükkân… <b>Birini seçin,</b> gerisini birlikte konuşalım.</p>
+    <svg class="hero-ok" viewBox="0 0 150 70" aria-hidden="true" focusable="false"><path d="M6 10 C40 6 70 22 92 44 C104 56 118 60 140 56"/><path d="M128 46 L141 56 L127 64"/></svg>
+  </div>
+  <svg class="sahne" id="sahne" viewBox="0 0 1440 900" data-dar="330 150 880 690" preserveAspectRatio="xMidYMax slice" role="group" aria-label="Sigorta türleri">
+    <g aria-hidden="true"><rect class="sahne-duvar" x="370" y="262" width="820" height="760"/><path class="sahne-sag" d="M640 150 L1300 256 V285 L640 229 Z"/><path class="sahne-sol" d="M300 256 L640 150 V229 L300 285 Z"/><circle class="civi" cx="452" cy="264" r="6"/><circle class="civi-ic" cx="452" cy="264" r="2.2"/><circle class="civi" cx="592" cy="241" r="6"/><circle class="civi-ic" cx="592" cy="241" r="2.2"/><circle class="civi" cx="720" cy="240" r="6"/><circle class="civi-ic" cx="720" cy="240" r="2.2"/><circle class="civi" cx="862" cy="252" r="6"/><circle class="civi-ic" cx="862" cy="252" r="2.2"/><circle class="civi" cx="992" cy="263" r="6"/><circle class="civi-ic" cx="992" cy="263" r="2.2"/><circle class="civi" cx="1110" cy="273" r="6"/><circle class="civi-ic" cx="1110" cy="273" r="2.2"/></g>
+    <a class="tilsim" data-id="tekne" href="urun-tekne.html" aria-label="Tekne ve yat sigortası" style="--gec:0ms"><g class="sarkac" style="transform-origin:452px 264px"><path class="ip" d="M452 264 L468 436"/><path class="ip-ic" d="M452 264 L468 436"/><g class="kalk" style="transform-origin:468px 506px"><circle class="alan" cx="468" cy="506" r="95"/><circle class="odak" cx="468" cy="506" r="106"/><use class="sticker" href="#s-tekne" x="373" y="411" width="190" height="190" transform="rotate(-6 468 506)"/><g class="etiket" aria-hidden="true"><rect x="390" y="615" width="155" height="38" rx="19"/><text x="468" y="640" text-anchor="middle">Tekne &amp; Yat</text></g></g></g></a>
+    <a class="tilsim" data-id="dask" href="urun-dask.html" aria-label="DASK, zorunlu deprem sigortası" style="--gec:110ms"><g class="sarkac" style="transform-origin:592px 241px"><path class="ip" d="M592 241 L604 346"/><path class="ip-ic" d="M592 241 L604 346"/><g class="kalk" style="transform-origin:604px 398px"><circle class="alan" cx="604" cy="398" r="75"/><circle class="odak" cx="604" cy="398" r="84"/><use class="sticker" href="#s-anahtar" x="529" y="323" width="150" height="150" transform="rotate(16 604 398)"/><g class="etiket" aria-hidden="true"><rect x="565" y="487" width="78" height="38" rx="19"/><text x="604" y="512" text-anchor="middle">DASK</text></g></g></g></a>
+    <a class="tilsim" data-id="konut" href="urun-konut.html" aria-label="Konut sigortası" style="--gec:220ms"><g class="sarkac" style="transform-origin:720px 240px"><path class="ip" d="M720 240 L728 577"/><path class="ip-ic" d="M720 240 L728 577"/><g class="kalk" style="transform-origin:728px 650px"><circle class="alan" cx="728" cy="650" r="107"/><circle class="odak" cx="728" cy="650" r="120"/><use class="sticker" href="#s-ev" x="621" y="543" width="214" height="214" transform="rotate(-4 728 650)"/><g class="etiket" aria-hidden="true"><rect x="684" y="771" width="89" height="38" rx="19"/><text x="728" y="796" text-anchor="middle">Konut</text></g></g></g></a>
+    <a class="tilsim" data-id="kasko" href="urun-kasko.html" aria-label="Kasko" style="--gec:330ms"><g class="sarkac" style="transform-origin:862px 252px"><path class="ip" d="M862 252 L878 437"/><path class="ip-ic" d="M862 252 L878 437"/><g class="kalk" style="transform-origin:878px 470px"><circle class="alan" cx="878" cy="470" r="103"/><circle class="odak" cx="878" cy="470" r="115"/><use class="sticker" href="#s-araba" x="775" y="367" width="206" height="206" transform="rotate(5 878 470)"/><g class="etiket" aria-hidden="true"><rect x="834" y="587" width="89" height="38" rx="19"/><text x="878" y="612" text-anchor="middle">Kasko</text></g></g></g></a>
+    <a class="tilsim" data-id="isyeri" href="urun-isyeri.html" aria-label="İş yeri sigortası" style="--gec:440ms"><g class="sarkac" style="transform-origin:992px 263px"><path class="ip" d="M992 263 L988 646"/><path class="ip-ic" d="M992 263 L988 646"/><g class="kalk" style="transform-origin:988px 690px"><circle class="alan" cx="988" cy="690" r="95"/><circle class="odak" cx="988" cy="690" r="106"/><use class="sticker" href="#s-dukkan" x="893" y="595" width="190" height="190" transform="rotate(-3 988 690)"/><g class="etiket" aria-hidden="true"><rect x="932" y="799" width="111" height="38" rx="19"/><text x="988" y="824" text-anchor="middle">İş yeri</text></g></g></g></a>
+    <a class="tilsim" data-id="seyahat" href="urun-seyahat.html" aria-label="Seyahat sağlık sigortası" style="--gec:550ms"><g class="sarkac" style="transform-origin:1110px 273px"><path class="ip" d="M1110 273 L1108 394"/><path class="ip-ic" d="M1110 273 L1108 394"/><g class="kalk" style="transform-origin:1108px 452px"><circle class="alan" cx="1108" cy="452" r="80"/><circle class="odak" cx="1108" cy="452" r="90"/><use class="sticker" href="#s-bavul" x="1028" y="372" width="160" height="160" transform="rotate(7 1108 452)"/><g class="etiket" aria-hidden="true"><rect x="1052" y="546" width="111" height="38" rx="19"/><text x="1108" y="571" text-anchor="middle">Seyahat</text></g></g></g></a>
+  </svg>
+  <nav class="hero-urunler" aria-label="Öne çıkan sigortalar"><a class="hap" href="urun-kasko.html">Kasko</a><a class="hap" href="urun-konut.html">Konut</a><a class="hap" href="urun-dask.html">DASK</a><a class="hap" href="urun-tekne.html">Tekne &amp; Yat</a><a class="hap" href="urun-isyeri.html">İş yeri</a><a class="hap" href="urun-seyahat.html">Seyahat</a></nav>
+  <div class="hero-alt">
+    <a class="kart-hizli" href="#teklif">
+      <span class="hap hap--kucuk">WhatsApp'tan da olur</span>
+      <strong>Hızlı <br>teklif <svg class="ok" aria-hidden="true"><use href="#i-ok"/></svg></strong>
+      <span class="kupon-alt">Kısa form · Ücretsiz</span>
+    </a>
+    <a class="kart-hatirlat" href="police-hatirlatma.html">
+      <svg class="st zil" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use class="sticker" href="#s-zil"/></svg>
+      <strong>Poliçeniz bitmeden haber verelim</strong>
+      <span>Hatırlatma kurun <svg class="ok" aria-hidden="true"><use href="#i-ok"/></svg></span>
+    </a>
+  </div>
+</section>
 
-<section class="hero">
-  <svg class="hero-arc" viewBox="0 0 400 110" aria-hidden="true"><defs><linearGradient id="hs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8AA2BE"/><stop offset=".5" stop-color="#E6EDF4"/><stop offset="1" stop-color="#A2B6CD"/></linearGradient></defs><path fill="url(#hs)" d="M0 100 136 20V52L0 110Z"/><path fill="#4F6F94" d="M136 20 400 100V110L136 52Z"/></svg>
-  <div class="wrap">
+<section class="bolum acik-zemin" aria-labelledby="urun-baslik">
+  <div class="kap">
+    <div class="bolum-bas">
+      <h2 id="urun-baslik">Kendiniz için mi, işiniz için mi?</h2>
+      <p>Bir ürün seçin, ne kapsadığını görün. Gerisini bize bırakın; size en özelini, en uygununu çıkaralım.</p>
+    </div>
+    <div class="urun-grid">
+      <article class="urun-kart" data-urun-kart aria-labelledby="bireysel-b">
+        <div class="kart-ust">
+          <h3 class="hap hap--kucuk" id="bireysel-b">Bireysel</h3>
+          <a class="hap hap--kucuk" href="bireysel.html">17 ürünün tümü <svg class="ok" aria-hidden="true"><use href="#i-ok"/></svg></a>
+        </div>
+        <ul class="urun-liste dev-baslik">
+          <li class="aktif"><a href="urun-kasko.html" data-urun="Kasko" data-ozet="Aracınızı çarpma, hırsızlık, doğal afet gibi risklere karşı korur." data-st="s-araba"><span>Kasko</span><svg class="st" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use class="sticker" href="#s-araba"/></svg></a></li>
+          <li><a href="urun-trafik.html" data-urun="Trafik Sigortası" data-ozet="Kazada karşı tarafa verilen zararları yasal limitlerle karşılar." data-st="s-koni"><span>Trafik</span><svg class="st" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use class="sticker" href="#s-koni"/></svg></a></li>
+          <li><a href="urun-konut.html" data-urun="Konut Sigortası" data-ozet="Eviniz ve eşyalarınız için yangın, su baskını, hırsızlık güvencesi." data-st="s-ev"><span>Konut</span><svg class="st" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use class="sticker" href="#s-ev"/></svg></a></li>
+          <li><a href="urun-dask.html" data-urun="DASK" data-ozet="Zorunlu deprem sigortası: binanızdaki deprem hasarını DASK teminat limitleri dâhilinde karşılar." data-st="s-ev-dask"><span>DASK</span><svg class="st" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use class="sticker" href="#s-ev-dask"/></svg></a></li>
+          <li><a href="urun-tamamlayici-saglik.html" data-urun="Tamamlayıcı Sağlık" data-ozet="SGK anlaşmalı özel hastanelerde fark ücretini azaltmaya yönelik, poliçe limitleriyle sınırlı sağlık güvencesi." data-st="s-ilkyardim"><span>Sağlık</span><svg class="st" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use class="sticker" href="#s-ilkyardim"/></svg></a></li>
+          <li><a href="urun-seyahat.html" data-urun="Seyahat Sağlık" data-ozet="Yurt içi ve yurt dışı seyahatlerde sağlık ve acil durum güvencesi." data-st="s-bavul"><span>Seyahat</span><svg class="st" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use class="sticker" href="#s-bavul"/></svg></a></li>
+          <li><a href="urun-tekne.html" data-urun="Tekne &amp; Yat" data-ozet="Tekneniz için gövde, makine ve mali sorumluluk güvencesi." data-st="s-tekne"><span>Tekne &amp; Yat</span><svg class="st" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use class="sticker" href="#s-tekne"/></svg></a></li>
+          <li><a href="urun-hayat.html" data-urun="Hayat Sigortası" data-ozet="Vefat ve pakete göre maluliyet hâlinde sevdiklerinize güvence." data-st="s-kalp"><span>Hayat</span><svg class="st" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use class="sticker" href="#s-kalp"/></svg></a></li>
+        </ul>
+        <svg class="st urun-sahne" viewBox="0 0 100 100" aria-hidden="true"><use class="sticker" href="#s-araba"/></svg>
+        <div class="urun-ozet"><p data-ozet-yaz><b>Kasko</b>Aracınızı çarpma, hırsızlık, doğal afet gibi risklere karşı korur.</p><a class="hap hap--pembe" href="#teklif" data-urun="Kasko" data-ozet-dugme aria-label="Kasko için teklif iste">Teklif iste <svg class="ok" aria-hidden="true"><use href="#i-ok"/></svg></a></div>
+      </article>
+      <article class="urun-kart urun-kart--kurumsal" data-urun-kart aria-labelledby="kurumsal-b">
+        <div class="kart-ust">
+          <h3 class="hap hap--kucuk" id="kurumsal-b">Kurumsal</h3>
+          <span class="say">esnaf ve KOBİ</span>
+          <a class="hap hap--kucuk" href="kurumsal.html">10 ürünün tümü <svg class="ok" aria-hidden="true"><use href="#i-ok"/></svg></a>
+        </div>
+        <ul class="urun-liste dev-baslik">
+          <li class="aktif"><a href="urun-isyeri.html" data-urun="İş Yeri Sigortası" data-ozet="Dükkân, ofis ve depolar için yangın, hırsızlık, cam kırılması paketi." data-st="s-dukkan"><span>İş yeri</span><svg class="st" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use class="sticker" href="#s-dukkan"/></svg></a></li>
+          <li><a href="urun-otel.html" data-urun="Otel &amp; Turizm İşletmesi" data-ozet="Otel, pansiyon ve villa kiralama işletmelerine özel güvence." data-st="s-otel"><span>Otel &amp; Villa</span><svg class="st" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use class="sticker" href="#s-otel"/></svg></a></li>
+          <li><a href="urun-kobi.html" data-urun="KOBİ Paket" data-ozet="Küçük ve orta işletmeler için tek poliçede birden çok teminat." data-st="s-canta"><span>KOBİ Paket</span><svg class="st" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use class="sticker" href="#s-canta"/></svg></a></li>
+          <li><a href="urun-sorumluluk.html" data-urun="Sorumluluk Sigortaları" data-ozet="Üçüncü şahıslara, işverene ve mesleki sorumluluğa karşı güvence." data-st="s-terazi"><span>Sorumluluk</span><svg class="st" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use class="sticker" href="#s-terazi"/></svg></a></li>
+          <li><a href="urun-muhendislik.html" data-urun="Mühendislik Sigortaları" data-ozet="İnşaat, montaj ve makine kırılmasına karşı güvence." data-st="s-baret"><span>Mühendislik</span><svg class="st" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use class="sticker" href="#s-baret"/></svg></a></li>
+          <li><a href="urun-nakliyat.html" data-urun="Nakliyat Sigortası" data-ozet="Yurt içi ve uluslararası taşınan mallarınız için güvence." data-st="s-kamyon"><span>Nakliyat</span><svg class="st" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use class="sticker" href="#s-kamyon"/></svg></a></li>
+          <li><a href="urun-filo.html" data-urun="Filo Sigortası" data-ozet="Şirket araçlarınız için toplu kasko ve trafik çözümleri." data-st="s-filo"><span>Filo</span><svg class="st" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use class="sticker" href="#s-filo"/></svg></a></li>
+          <li><a href="urun-grup-saglik.html" data-urun="Grup Sağlık" data-ozet="Çalışanlarınız ve aileleri için toplu sağlık sigortası." data-st="s-ilkyardim"><span>Grup Sağlık</span><svg class="st" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use class="sticker" href="#s-ilkyardim"/></svg></a></li>
+          <li><a href="urun-siber.html" data-urun="Siber Risk Sigortası" data-ozet="Veri ihlali ve siber saldırı kaynaklı zararlara karşı güvence." data-st="s-kilit"><span>Siber Risk</span><svg class="st" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use class="sticker" href="#s-kilit"/></svg></a></li>
+        </ul>
+        <svg class="st urun-sahne" viewBox="0 0 100 100" aria-hidden="true"><use class="sticker" href="#s-dukkan"/></svg>
+        <div class="urun-ozet"><p data-ozet-yaz><b>İş Yeri Sigortası</b>Dükkân, ofis ve depolar için yangın, hırsızlık, cam kırılması paketi.</p><a class="hap hap--pembe" href="#teklif" data-urun="İş Yeri Sigortası" data-ozet-dugme aria-label="İş Yeri Sigortası için teklif iste">Teklif iste <svg class="ok" aria-hidden="true"><use href="#i-ok"/></svg></a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="bolum buz acik-zemin" aria-labelledby="bento-baslik">
+  <div class="kap">
+    <div class="bolum-bas">
+      <h2 id="bento-baslik">Sigortanızı tanıdığınız biri yapsın.</h2>
+      <p>Teklifte de yenilemede de aynı kişiyle konuşursunuz. Hasarda sizi şirketin hasar hattına yönlendirir, dosyanızı birlikte takip ederiz.</p>
+    </div>
+    <div class="bento">
+      <article class="b b-foto koyu-kart" aria-labelledby="foto-b">
+        <div class="asili">
+          <span class="asili-ip" aria-hidden="true"></span>
+          <div class="polaroid"><figure class="foto-alan " style="--oran:4 / 5"><div class="foto-yer"><svg aria-hidden="true"><use href="#i-foto"/></svg></div><figcaption class="foto-etiket"><span>Fotoğraf yer tutucusu · Meltem Hanım ofiste</span></figcaption></figure><span class="polaroid-yazi">Meltem Demirel · Kalkan</span></div>
+        </div>
+        <h3 id="foto-b">Meltem Hanım'a doğrudan sorun.</h3>
+        <p>Teklifte de yenilemede de karşınızda aynı kişi. <a href="tel:+905397232524">0 (539) 723 25 24</a></p>
+      </article>
+
+      <article class="b b-takvim" aria-labelledby="takvim-b">
+        <div class="takvim-metin">
+          <h3 id="takvim-b">Her poliçenin bitişi başka bir ayda.</h3>
+          <p>Kasko bir ayda, DASK başka bir ayda, tekne bir başkasında biter. Bitiş tarihlerini bize bırakın; izninizle süresi dolmadan hatırlatalım.</p>
+          <a class="bag" href="police-hatirlatma.html">Hatırlatma kurun <svg class="ok" aria-hidden="true"><use href="#i-ok"/></svg></a>
+        </div>
+        <figure class="takvim" role="img" aria-label="Örnek yenileme takvimi: kasko mart, tekne nisan, DASK ve konut haziran, sağlık ekim.">
+          <ol class="aylar" aria-hidden="true"><li><span>Oca</span></li><li><span>Şub</span></li><li class="dolu"><span>Mar</span><i>Kasko</i></li><li class="dolu"><span>Nis</span><i>Tekne</i></li><li><span>May</span></li><li class="dolu"><span>Haz</span><i>DASK</i><i>Konut</i></li><li><span>Tem</span></li><li><span>Ağu</span></li><li><span>Eyl</span></li><li class="dolu"><span>Eki</span><i>Sağlık</i></li><li><span>Kas</span></li><li><span>Ara</span></li></ol><svg class="st takvim-zil" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use class="sticker" href="#s-zil"/></svg>
+          <figcaption aria-hidden="true">Örnek takvim</figcaption>
+        </figure>
+      </article>
+
+      <article class="b b-hasar" aria-labelledby="hasar-b">
+        <div class="b-ust"><span class="hap hap--kucuk">Hasar anında</span><svg class="st hasar-st" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use class="sticker" href="#s-ilkyardim"/></svg></div>
+        <h3 id="hasar-b">Önce şirketin hasar hattı, sonra biz.</h3>
+        <ol class="adimlar">
+          <li><b aria-hidden="true">1</b><p><strong>Güvenliği sağlayın.</strong> Yaralı varsa 112'yi arayın.</p></li>
+          <li><b aria-hidden="true">2</b><p><strong>Hasarı şirkete bildirin.</strong> Poliçenizdeki sigorta şirketinin hasar hattını arayın. Fotoğraf çekin; araç kazasında gerekiyorsa kaza tespit tutanağını doldurun.</p></li>
+          <li><b aria-hidden="true">3</b><p><strong>Bize haber verin.</strong> Dosyanızı sizinle birlikte takip edelim: <a href="tel:+905397232524">0 (539) 723 25 24</a></p></li>
+        </ol>
+      </article>
+
+      <article class="b b-mesaj">
+        <svg class="balon" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><g class="sticker">
+          <path class="f-b" d="M50 10 C74 10 92 26 92 46 C92 66 74 82 50 82 Q42 82 35 80 L14 90 L20 72 Q8 61 8 46 C8 26 26 10 50 10 Z"/>
+          <circle class="f-m nokta" cx="32" cy="46" r="6"/><circle class="f-m nokta" cx="50" cy="46" r="6" style="animation-delay:120ms"/><circle class="f-p nokta" cx="68" cy="46" r="6" style="animation-delay:240ms"/>
+        </g></svg>
+        <h3>Bir mesaj yeter.</h3>
+        <p>Neyi sigortalatmak istediğinizi yazın; gereken bilgileri biz soralım.</p>
+        <div class="alt-satir">
+          <a class="hap hap--wa-dolu" href="https://wa.me/905397232524?text=Merhaba%2C%20sigorta%20teklifi%20almak%20istiyorum.">WhatsApp'tan yazın <svg class="ok" aria-hidden="true"><use href="#i-ok"/></svg></a>
+          <a class="tel" href="tel:+905397232524">0 (539) 723 25 24</a>
+        </div>
+      </article>
+
+      <article class="b b-villa" aria-labelledby="villa-b">
+        <figure class="foto-alan kalkan-foto" style="--oran:16 / 10"><div class="foto-yer"><svg aria-hidden="true"><use href="#i-foto"/></svg></div><figcaption class="foto-etiket"><span>Fotoğraf yer tutucusu · Kalkan limanı</span></figcaption></figure>
+        <div class="villa-ic">
+          <div class="haplar"><span class="hap hap--kucuk">Kalkan · Kaş</span><span class="hap hap--kucuk">Sezon öncesi</span></div>
+          <h3 id="villa-b">Sezon açılmadan yazlığınıza birlikte bakalım.</h3>
+          <ul class="kontrol">
+            <li>DASK ve konut poliçenizin bitiş tarihleri</li>
+            <li>Evi kiraya veriyorsanız bunun poliçede yazması</li>
+            <li>Ev uzun süre boş kalıyorsa poliçedeki şartlar</li>
+            <li>Misafirler için üçüncü kişilere karşı sorumluluk</li>
+          </ul>
+          <a class="bag" href="urun-otel.html">Villa kiralıyorsanız: işletme sigortası <svg class="ok" aria-hidden="true"><use href="#i-ok"/></svg></a>
+        </div>
+      </article>
+
+      <article class="b b-cizim">
+        <div class="metin">
+          <h3>Tapuya gitmeden DASK poliçeniz hazır olsun.</h3>
+          <p>DASK binaya bağlıdır ve tapu işlemlerinde zorunlu deprem sigortası poliçesi aranır. Ev alırken telaşta unutulmasın; birkaç bilgiyle hazırlayalım. <a href="urun-dask.html">DASK hakkında</a></p>
+        </div>
+        <svg class="cizim" viewBox="0 0 420 300" aria-hidden="true" focusable="false">
+          <path class="cz" d="M8 286 H412"/>
+          <path class="cz cz-d2" d="M150 96 L232 64 V82 L150 104 Z"/>
+          <path class="cz cz-d1" d="M232 64 L392 96 V104 L232 82 Z"/>
+          <path class="cz" d="M164 102 V286 M378 100 V286"/>
+          <rect class="cz" x="184" y="142" width="28" height="32"/><path class="cz" d="M198 142 V174 M184 158 H212"/>
+          <rect class="cz" x="232" y="150" width="70" height="136"/>
+          <path class="cz cz-d2" d="M302 150 L340 138 V298 L302 286 Z"/>
+          <circle cx="331" cy="222" r="4" class="cz cz-b"/>
+          <circle class="cz" cx="331" cy="236" r="7"/>
+          <path class="cz" d="M331 243 V262 M331 252 H337 M331 258 H336"/>
+          <use class="sticker" href="#s-ev" x="300" y="240" width="40" height="40" transform="rotate(-10 320 260)"/>
+          <path class="cz cz-d1" d="M20 206 H118 V286 H20 Z"/>
+          <path class="cz cz-b" d="M20 206 L40 190 H138 L118 206 Z"/>
+          <path class="cz cz-d2" d="M118 206 L138 190 V270 L118 286 Z"/>
+          <path class="cz" d="M69 206 V236 M69 206 L89 190"/>
+          <path class="cz cz-d1" d="M34 150 H98 V190 H34 Z"/>
+          <path class="cz cz-b" d="M34 150 L48 138 H112 L98 150 Z"/>
+          <path class="cz cz-d2" d="M98 150 L112 138 V178 L98 190 Z"/>
+          <path class="cz" d="M66 150 V170 M66 150 L80 138"/>
+        </svg>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="bolum teklif" id="teklif" aria-labelledby="teklif-baslik">
+  <div class="kap teklif-ic">
     <div>
-      <h1><span>Doğru sigorta,</span><span>güvenilir hizmet.</span></h1>
-      <p class="hero-lead">Kalkan, Kaş ve Fethiye'de bireyler, esnaf ve işletmeler için 25 sigorta şirketinin tekliflerini karşılaştırıyor, size uygun olanı sade bir dille anlatıyoruz.</p>
-      <a class="btn btn-primary hero-cta" href="#hizli-teklif">Hızlı teklif al <svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <h2 id="teklif-baslik">Hangi sigortayı arıyorsunuz? Gerisini biz karşılaştıralım.</h2>
+      <div class="haplar"><span class="hap">Kısa form</span><span class="hap">Teklif almak ücretsiz</span><span class="hap">WhatsApp'tan da olur</span></div>
+      <div class="stickerlar" aria-hidden="true">
+        <svg class="st" viewBox="0 0 100 100" aria-hidden="true" focusable="false" style="left:0;top:46px;width:138px;transform:rotate(-8deg)"><use class="sticker" href="#s-bavul"/></svg>
+        <svg class="st" viewBox="0 0 100 100" aria-hidden="true" focusable="false" style="left:128px;top:70px;width:170px;transform:rotate(5deg)"><use class="sticker" href="#s-araba"/></svg>
+        <svg class="st" viewBox="0 0 100 100" aria-hidden="true" focusable="false" style="left:300px;top:6px;width:150px;transform:rotate(12deg)"><use class="sticker" href="#s-ev"/></svg>
+      </div>
+    </div>
+    <div class="form-kart"><h3>Hızlı teklif</h3><form action="teklif.php" method="post" accept-charset="UTF-8" data-teklif><div class="alan"><label for="urun">Sigorta türü</label><select id="urun" name="urun" required><option value="">Seçin</option><optgroup label="Bireysel"><option value="Trafik Sigortası">Trafik Sigortası</option><option value="Kasko">Kasko</option><option value="İhtiyari Mali Mesuliyet">İhtiyari Mali Mesuliyet</option><option value="Motosiklet Sigortası">Motosiklet Sigortası</option><option value="Yeşil Kart">Yeşil Kart</option><option value="DASK">DASK</option><option value="Konut Sigortası">Konut Sigortası</option><option value="Tamamlayıcı Sağlık">Tamamlayıcı Sağlık</option><option value="Özel Sağlık">Özel Sağlık</option><option value="Seyahat Sağlık">Seyahat Sağlık</option><option value="Yabancı Sağlık">Yabancı Sağlık</option><option value="Ferdi Kaza">Ferdi Kaza</option><option value="Hayat Sigortası">Hayat Sigortası</option><option value="Bireysel Emeklilik">Bireysel Emeklilik</option><option value="Tekne &amp; Yat">Tekne &amp; Yat</option><option value="Evcil Hayvan">Evcil Hayvan</option><option value="Cep Telefonu">Cep Telefonu</option></optgroup><optgroup label="Kurumsal"><option value="İş Yeri Sigortası">İş Yeri Sigortası</option><option value="Otel &amp; Turizm İşletmesi">Otel &amp; Turizm İşletmesi</option><option value="KOBİ Paket">KOBİ Paket</option><option value="Sorumluluk Sigortaları">Sorumluluk Sigortaları</option><option value="Mühendislik Sigortaları">Mühendislik Sigortaları</option><option value="Nakliyat Sigortası">Nakliyat Sigortası</option><option value="Filo Sigortası">Filo Sigortası</option><option value="Grup Sağlık">Grup Sağlık</option><option value="Grup Ferdi Kaza">Grup Ferdi Kaza</option><option value="Siber Risk Sigortası">Siber Risk Sigortası</option></optgroup><option value="Diğer / emin değilim">Diğer / emin değilim</option></select></div><div class="alan"><label for="telefon">Telefon</label><input id="telefon" name="telefon" type="tel" inputmode="tel" autocomplete="tel" placeholder="05xx xxx xx xx" maxlength="30" required></div><div class="alan"><label for="ad">Ad soyad <span>(isteğe bağlı)</span></label><input id="ad" name="ad" type="text" autocomplete="name" maxlength="80"></div><div class="bal" aria-hidden="true"><label for="web_sitesi">Bu alanı boş bırakın</label><input id="web_sitesi" name="web_sitesi" type="text" tabindex="-1" autocomplete="off"></div><input type="hidden" name="t" value=""><input type="hidden" name="kaynak" value="anasayfa-hizli-teklif"><button class="gonder" type="submit">Teklif iste <svg class="ok" aria-hidden="true"><use href="#i-ok"/></svg></button><p data-durum role="status" aria-live="polite"></p><p class="kucuk">Kişisel verileriniz, talebinize yanıt vermek amacıyla <a href="kvkk-aydinlatma-metni.html">Aydınlatma Metni</a> kapsamında işlenir. Teklif sonrası sizi arayıp seçenekleri anlatırız.</p></form><p class="veya">Yazmak daha kolaysa: <a href="https://wa.me/905397232524">WhatsApp'tan yazın</a> ya da arayın <a href="tel:+905397232524">0 (539) 723 25 24</a></p></div>
+  </div>
+</section>
+
+<section class="bolum bolum--ince acik-zemin" id="sirketler" aria-labelledby="sirket-baslik">
+  <div class="kap">
+    <div class="bolum-bas">
+      <h2 id="sirket-baslik">Anlaşmalı şirketlerimiz</h2>
+      <p>Ürününüze göre bu şirketlerden teklif alıp yan yana koyuyoruz. Poliçenizi seçtiğiniz sigorta şirketi düzenler.</p>
     </div>
   </div>
-</section>
-<section class="companies" aria-label="Anlaşmalı sigorta şirketleri">
-<div class="wrap companies-head"><p>25 sigorta şirketinin teklifini tek adreste karşılaştırıyoruz.</p><a class="link" href="sirketler.html">Tüm şirketler <svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-<div class="marquees"></div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <div class="head"><h2>Hangi sigortayı arıyorsunuz?</h2>
-      <div class="seg" role="tablist" aria-label="Müşteri tipi"><span class="seg-ind" aria-hidden="true"></span><button role="tab" aria-selected="true" data-seg="bireysel">Bireysel</button><button role="tab" aria-selected="false" data-seg="kurumsal">Kurumsal</button></div></div>
-    <div class="cats" id="cats" role="tabpanel"></div>
+  
+  <div class="seritler" tabindex="0" role="region" aria-label="Anlaşmalı şirket logoları, kayan şerit. Durdurmak için Enter'a basın.">
+    <div class="serit serit--1"><ul class="serit-ray"><li><img class="sirket-logo" src="assets/img/sirketler/turkiye-sigorta.svg" alt="Türkiye Sigorta" width="147" height="19" style="--lw:147px" decoding="async"></li><li><img class="sirket-logo" src="assets/img/sirketler/allianz.svg" alt="Allianz Sigorta" width="106" height="26" style="--lw:106px" decoding="async"></li><li><img class="sirket-logo" src="assets/img/sirketler/anadolu-sigorta.svg" alt="Anadolu Sigorta" width="101" height="28" style="--lw:101px" decoding="async"></li><li><img class="sirket-logo" src="assets/img/sirketler/axa.svg" alt="AXA Sigorta" width="53" height="53" style="--lw:53px" decoding="async"></li><li><img class="sirket-logo" src="assets/img/sirketler/aksigorta.svg" alt="Aksigorta" width="140" height="20" style="--lw:140px" decoding="async"></li><li><img class="sirket-logo" src="assets/img/sirketler/sompo.svg" alt="Sompo Sigorta" width="119" height="41" style="--lw:119px" decoding="async"></li><li><img class="sirket-logo" src="assets/img/sirketler/hdi.svg" alt="HDI Sigorta" width="83" height="34" style="--lw:83px" decoding="async"></li><li><img class="sirket-logo" src="assets/img/sirketler/mapfre.svg" alt="Mapfre Sigorta" width="101" height="28" style="--lw:101px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/turkiye-sigorta.svg" alt="" width="147" height="19" style="--lw:147px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/allianz.svg" alt="" width="106" height="26" style="--lw:106px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/anadolu-sigorta.svg" alt="" width="101" height="28" style="--lw:101px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/axa.svg" alt="" width="53" height="53" style="--lw:53px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/aksigorta.svg" alt="" width="140" height="20" style="--lw:140px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/sompo.svg" alt="" width="119" height="41" style="--lw:119px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/hdi.svg" alt="" width="83" height="34" style="--lw:83px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/mapfre.svg" alt="" width="101" height="28" style="--lw:101px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/turkiye-sigorta.svg" alt="" width="147" height="19" style="--lw:147px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/allianz.svg" alt="" width="106" height="26" style="--lw:106px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/anadolu-sigorta.svg" alt="" width="101" height="28" style="--lw:101px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/axa.svg" alt="" width="53" height="53" style="--lw:53px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/aksigorta.svg" alt="" width="140" height="20" style="--lw:140px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/sompo.svg" alt="" width="119" height="41" style="--lw:119px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/hdi.svg" alt="" width="83" height="34" style="--lw:83px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/mapfre.svg" alt="" width="101" height="28" style="--lw:101px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/turkiye-sigorta.svg" alt="" width="147" height="19" style="--lw:147px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/allianz.svg" alt="" width="106" height="26" style="--lw:106px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/anadolu-sigorta.svg" alt="" width="101" height="28" style="--lw:101px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/axa.svg" alt="" width="53" height="53" style="--lw:53px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/aksigorta.svg" alt="" width="140" height="20" style="--lw:140px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/sompo.svg" alt="" width="119" height="41" style="--lw:119px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/hdi.svg" alt="" width="83" height="34" style="--lw:83px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/mapfre.svg" alt="" width="101" height="28" style="--lw:101px" decoding="async"></li></ul></div>
+    <div class="serit serit--2"><ul class="serit-ray"><li><img class="sirket-logo" src="assets/img/sirketler/ray.svg" alt="Ray Sigorta" width="86" height="33" style="--lw:86px" decoding="async"></li><li><img class="sirket-logo" src="assets/img/sirketler/quick.svg" alt="Quick Sigorta" width="99" height="28" style="--lw:99px" decoding="async"></li><li><img class="sirket-logo" src="assets/img/sirketler/neova.svg" alt="Neova Katılım Sigorta" width="96" height="29" style="--lw:96px" decoding="async"></li><li><img class="sirket-logo" src="assets/img/sirketler/doga.svg" alt="Doğa Sigorta" width="97" height="29" style="--lw:97px" decoding="async"></li><li><img class="sirket-logo" src="assets/img/sirketler/unico.svg" alt="Unico Sigorta" width="92" height="30" style="--lw:92px" decoding="async"></li><li><img class="sirket-logo" src="assets/img/sirketler/ankara.png" alt="Ankara Sigorta" width="66" height="47" style="--lw:66px" decoding="async"></li><li><img class="sirket-logo" src="assets/img/sirketler/bereket.svg" alt="Bereket Sigorta" width="104" height="27" style="--lw:104px" decoding="async"></li><li style="--op:0.9"><img class="sirket-logo" src="assets/img/sirketler/corpus.png" alt="Corpus Sigorta" width="65" height="57" style="--lw:65px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/ray.svg" alt="" width="86" height="33" style="--lw:86px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/quick.svg" alt="" width="99" height="28" style="--lw:99px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/neova.svg" alt="" width="96" height="29" style="--lw:96px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/doga.svg" alt="" width="97" height="29" style="--lw:97px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/unico.svg" alt="" width="92" height="30" style="--lw:92px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/ankara.png" alt="" width="66" height="47" style="--lw:66px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/bereket.svg" alt="" width="104" height="27" style="--lw:104px" decoding="async"></li><li aria-hidden="true" style="--op:0.9"><img class="sirket-logo" src="assets/img/sirketler/corpus.png" alt="" width="65" height="57" style="--lw:65px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/ray.svg" alt="" width="86" height="33" style="--lw:86px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/quick.svg" alt="" width="99" height="28" style="--lw:99px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/neova.svg" alt="" width="96" height="29" style="--lw:96px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/doga.svg" alt="" width="97" height="29" style="--lw:97px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/unico.svg" alt="" width="92" height="30" style="--lw:92px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/ankara.png" alt="" width="66" height="47" style="--lw:66px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/bereket.svg" alt="" width="104" height="27" style="--lw:104px" decoding="async"></li><li aria-hidden="true" style="--op:0.9"><img class="sirket-logo" src="assets/img/sirketler/corpus.png" alt="" width="65" height="57" style="--lw:65px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/ray.svg" alt="" width="86" height="33" style="--lw:86px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/quick.svg" alt="" width="99" height="28" style="--lw:99px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/neova.svg" alt="" width="96" height="29" style="--lw:96px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/doga.svg" alt="" width="97" height="29" style="--lw:97px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/unico.svg" alt="" width="92" height="30" style="--lw:92px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/ankara.png" alt="" width="66" height="47" style="--lw:66px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/bereket.svg" alt="" width="104" height="27" style="--lw:104px" decoding="async"></li><li aria-hidden="true" style="--op:0.9"><img class="sirket-logo" src="assets/img/sirketler/corpus.png" alt="" width="65" height="57" style="--lw:65px" decoding="async"></li></ul></div>
+    <div class="serit serit--3"><ul class="serit-ray"><li style="--op:0.75"><img class="sirket-logo" src="assets/img/sirketler/hepiyi.png" alt="Hepiyi Sigorta" width="74" height="38" style="--lw:74px" decoding="async"></li><li><img class="sirket-logo" src="assets/img/sirketler/veha.svg" alt="Veha Sigorta" width="96" height="29" style="--lw:96px" decoding="async"></li><li><img class="sirket-logo" src="assets/img/sirketler/koru.png" alt="Koru Sigorta" width="111" height="25" style="--lw:111px" decoding="async"></li><li><img class="sirket-logo" src="assets/img/sirketler/gig.svg" alt="GIG Sigorta" width="72" height="56" style="--lw:72px" decoding="async"></li><li><img class="sirket-logo" src="assets/img/sirketler/eureko.svg" alt="Eureko Sigorta" width="85" height="33" style="--lw:85px" decoding="async"></li><li><img class="sirket-logo" src="assets/img/sirketler/referans.png" alt="Referans Sigorta" width="80" height="35" style="--lw:80px" decoding="async"></li><li style="--op:0.85"><img class="sirket-logo" src="assets/img/sirketler/bupa-acibadem.png" alt="Bupa Acıbadem Sigorta" width="97" height="29" style="--lw:97px" decoding="async"></li><li><img class="sirket-logo" src="assets/img/sirketler/agesa.svg" alt="AgeSA Hayat ve Emeklilik" width="102" height="27" style="--lw:102px" decoding="async"></li><li aria-hidden="true" style="--op:0.75"><img class="sirket-logo" src="assets/img/sirketler/hepiyi.png" alt="" width="74" height="38" style="--lw:74px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/veha.svg" alt="" width="96" height="29" style="--lw:96px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/koru.png" alt="" width="111" height="25" style="--lw:111px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/gig.svg" alt="" width="72" height="56" style="--lw:72px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/eureko.svg" alt="" width="85" height="33" style="--lw:85px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/referans.png" alt="" width="80" height="35" style="--lw:80px" decoding="async"></li><li aria-hidden="true" style="--op:0.85"><img class="sirket-logo" src="assets/img/sirketler/bupa-acibadem.png" alt="" width="97" height="29" style="--lw:97px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/agesa.svg" alt="" width="102" height="27" style="--lw:102px" decoding="async"></li><li aria-hidden="true" style="--op:0.75"><img class="sirket-logo" src="assets/img/sirketler/hepiyi.png" alt="" width="74" height="38" style="--lw:74px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/veha.svg" alt="" width="96" height="29" style="--lw:96px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/koru.png" alt="" width="111" height="25" style="--lw:111px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/gig.svg" alt="" width="72" height="56" style="--lw:72px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/eureko.svg" alt="" width="85" height="33" style="--lw:85px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/referans.png" alt="" width="80" height="35" style="--lw:80px" decoding="async"></li><li aria-hidden="true" style="--op:0.85"><img class="sirket-logo" src="assets/img/sirketler/bupa-acibadem.png" alt="" width="97" height="29" style="--lw:97px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/agesa.svg" alt="" width="102" height="27" style="--lw:102px" decoding="async"></li><li aria-hidden="true" style="--op:0.75"><img class="sirket-logo" src="assets/img/sirketler/hepiyi.png" alt="" width="74" height="38" style="--lw:74px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/veha.svg" alt="" width="96" height="29" style="--lw:96px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/koru.png" alt="" width="111" height="25" style="--lw:111px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/gig.svg" alt="" width="72" height="56" style="--lw:72px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/eureko.svg" alt="" width="85" height="33" style="--lw:85px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/referans.png" alt="" width="80" height="35" style="--lw:80px" decoding="async"></li><li aria-hidden="true" style="--op:0.85"><img class="sirket-logo" src="assets/img/sirketler/bupa-acibadem.png" alt="" width="97" height="29" style="--lw:97px" decoding="async"></li><li aria-hidden="true"><img class="sirket-logo" src="assets/img/sirketler/agesa.svg" alt="" width="102" height="27" style="--lw:102px" decoding="async"></li></ul></div>
+  </div>
+  <p class="gizli" aria-live="polite" data-serit-durum></p>
+  <div class="kap sirket-alt">
+    <span>Logolar ilgili şirketlerin tescilli markalarıdır.</span>
+    <a class="bag" href="sirketler.html">Tüm şirketleri görün <svg class="ok" aria-hidden="true"><use href="#i-ok"/></svg></a>
   </div>
 </section>
-
-<section class="section section-ice">
-  <div class="wrap">
-    <div class="head"><h2>Poliçeniz üç adımda hazır</h2></div>
-    <div class="flow" id="flow">
-      <div style="--i:0"><h3>Bize anlatın</h3><p>Formu doldurun ya da arayın. Neyi, neye karşı korumak istediğinizi konuşalım.</p></div>
-      <div style="--i:1"><h3>Karşılaştıralım</h3><p>25 şirketin teminat ve fiyatlarını yan yana koyup size kısa bir özet sunalım.</p></div>
-      <div style="--i:2"><h3>Poliçenizi düzenleyelim</h3><p>Seçtiğiniz poliçe düzenlenir; vadesi yaklaşınca yenilemeyi biz hatırlatırız.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="section quick-sec" id="hizli-teklif">
-  <div class="wrap quick-wrap">
-    <div><h2>Hızlı teklif</h2><p>Ürünü seçin, numaranızı bırakın; 25 şirketin tekliflerini karşılaştırıp sizi arayalım.</p></div>
-    <div class="quick">
-      <form class="form" id="hq" novalidate>
-        <div class="field"><label for="hq-u">Sigorta türü</label><select id="hq-u" required></select><div class="err">Bir sigorta türü seçin.</div></div>
-        <div class="field"><label for="hq-tel">Telefon</label><input id="hq-tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="05xx xxx xx xx" required><div class="err">Geçerli bir telefon numarası yazın.</div></div>
-        <button class="btn btn-primary" type="submit">Teklif iste</button>
-        <p class="note">Ücretsizdir, sizi hiçbir şeye bağlamaz.</p>
-      </form>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap why">
-    <p class="why-quote">Tek bir sigorta şirketinin değil, sizin tarafınızdayız. Size en uygun poliçeyi bulmak için 25 şirketi karşılaştırıyoruz.</p>
-    <dl>
-      <dt>Tek muhatap</dt><dd>Çağrı merkezi yok. Sizi tanıyan, telefonunuza çıkan bir insanla konuşursunuz.</dd>
-      <dt>Açık anlatım</dt><dd>Teminatı, muafiyeti ve istisnaları imzadan önce sade bir dille anlatırız.</dd>
-      <dt>Yerel ve yakın</dt><dd>Kalkan'dayız; Kaş ve Fethiye'deki ev, araç ve işletmelerin ihtiyaçlarını biliyoruz.</dd>
-    </dl>
-  </div>
-</section>
-
-<section class="section section-ice">
-  <div class="wrap remind">
-    <div><h2>Vadesini biz takip edelim</h2><p class="muted">Poliçenizin bitiş tarihini bırakın; süresi dolmadan önce yeni tekliflerle sizi arayalım.</p><a class="link" href="police-hatirlatma.html">Birden fazla poliçe için <svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-    <div>
-      <form class="form inline-form" data-basit novalidate>
-        <div class="field"><label for="r-tel">Telefon</label><input id="r-tel" type="tel" inputmode="tel" autocomplete="tel" required><div class="err">Geçerli bir numara yazın.</div></div>
-        <div class="field"><label for="r-tarih">Poliçe bitiş tarihi</label><input id="r-tarih" type="date" required><div class="err">Tarih seçin.</div></div>
-        <button class="btn btn-primary" type="submit">Hatırlat</button>
-      </form>
-      <div class="success"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><h3>Hatırlatma kuruldu</h3><p class="muted">Vade tarihinden önce sizi arayacağız. (Taslak: form henüz bir yere gönderilmiyor.)</p></div>
-    </div>
-  </div>
-</section>
-
 </main>
-<footer id="site-footer"></footer>
-<script src="assets/js/data.js"></script>
-<script src="assets/js/site.js"></script>
-<script>
-var B=MD.urunler.bireysel,K=MD.urunler.kurumsal,all=B.concat(K);
-var sel=document.getElementById('hq-u');sel.innerHTML='<option value="">Seçin</option><optgroup label="Bireysel">'+B.map(function(u){return '<option value="'+u.id+'">'+u.ad+'</option>'}).join('')+'</optgroup><optgroup label="Kurumsal">'+K.map(function(u){return '<option value="'+u.id+'">'+u.ad+'</option>'}).join('')+'</optgroup>';
-document.getElementById('hq').addEventListener('submit',function(e){e.preventDefault();var t=document.getElementById('hq-tel'),bad=false;
- [[sel,!sel.value],[t,t.value.replace(/\D/g,'').length<10]].forEach(function(p){p[0].closest('.field').classList.toggle('has-err',p[1]);if(p[1]&&!bad){p[0].focus();bad=true}});
- if(!bad){try{sessionStorage.setItem('md-tel',t.value)}catch(_){}location.href='teklif-al.html#'+sel.value}});
-var cats=document.getElementById('cats'),A='<svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
-function show(tip,anim){var ks=MD.kategoriler[tip].slice(1);cats.style.setProperty('--n',ks.length);
- cats.innerHTML=ks.map(function(k,i){return '<div class="cat" style="--i:'+i+'"><h3>'+k[1]+'</h3><ul>'+MD.urunler[tip].filter(function(u){return u.kat===k[0]}).map(function(u){return '<li><a href="urun.html#'+u.id+'"><span>'+u.ad+(u.rozet?'<small>'+u.rozet+'</small>':'')+'</span>'+A+'</a></li>'}).join('')+'</ul></div>'}).join('');
- if(anim){cats.classList.remove('swap');void cats.offsetWidth;cats.classList.add('swap')}}
-show('bireysel',false);MD.segment(document.querySelector('.head .seg'),function(t){show(t,true)});
-MD.onView(document.getElementById('flow'),function(el){el.classList.add('is-on')});
-</script>
+
+
+<footer class="alt">
+  <div class="kap">
+    <div class="alt-ust">
+      <div class="alt-logo">
+        <img src="assets/img/logo-koyu.svg" alt="Meltem Demirel Sigorta Acenteliği" width="680" height="246" loading="lazy">
+        <p>Doğru sigorta, güvenilir hizmet.</p>
+      </div>
+      <div>
+        <h2>İletişim</h2>
+        <ul>
+          <li><a href="tel:+905397232524">0 (539) 723 25 24</a></li>
+          <li><a href="https://wa.me/905397232524">WhatsApp</a></li>
+          <li>E-posta: <a href="mailto:sigorta@meltemdemirel.com">sigorta@meltemdemirel.com</a></li>
+          <li>Kalkan, Kaş / Antalya<br>Açık adres: <span class="eklenecek">[eklenecek]</span></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Sayfalar</h2>
+        <ul>
+          <li><a href="bireysel.html">Bireysel sigortalar</a></li>
+          <li><a href="kurumsal.html">Kurumsal sigortalar</a></li>
+          <li><a href="teklif-al.html">Teklif al</a></li>
+          <li><a href="police-hatirlatma.html">Poliçe hatırlatma</a></li>
+          <li><a href="sirketler.html">Anlaşmalı şirketler</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </div>
+      <div>
+        
+        <h2>Yasal</h2>
+        <ul>
+          <li><a href="kvkk-aydinlatma-metni.html">KVKK Aydınlatma Metni</a></li>
+          <li><a href="cerez-politikasi.html">Çerez Politikası</a></li>
+          <li class="js-goster"><button class="alt-bag" type="button" data-cerez-ac aria-controls="cerez">Çerez tercihleri</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="alt-yasal">
+      <span>© 2026 Meltem Demirel Sigorta Acenteliği</span>
+      <span>Sigorta Acenteliği · Kalkan</span>
+      <span>Poliçeler anlaşmalı sigorta şirketleri tarafından düzenlenir.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/905397232524" aria-label="WhatsApp'tan yazın">
+  <span class="d"><svg aria-hidden="true"><use href="#i-wa"/></svg></span><span class="w-yazi">WhatsApp</span>
+</a>
+
+<script src="assets/js/site.js" defer></script>
+<script src="assets/js/istemci.js" defer></script>
 </body>
 </html>
